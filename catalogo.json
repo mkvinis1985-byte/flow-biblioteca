@@ -922,6 +922,478 @@
    "usado_em": [],
    "epoca": "intemporal",
    "pais": "geral"
+  },
+  {
+   "id": "fz_de05_760770fb",
+   "arquivo": "fz_de05_760770fb.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Interior de carro à noite na autobahn, transporter de carros no sentido oposto, vidro lateral estilhaça com furo de bala",
+   "prompt": "Cinematic realistic night footage, German autobahn 2009, view from the driver seat of a small European car... side window spiderwebs with a small impact hole... No people visible.",
+   "tags": [
+    "autobahn",
+    "noite",
+    "carro",
+    "vidro",
+    "tiro",
+    "abertura"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05 (abertura — exclusivo, não reutilizar como abertura)"
+   ],
+   "epoca": "2000s",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_086fd58e",
+   "arquivo": "fz_de05_086fd58e.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Caminhão solitário na autobahn à noite visto de viaduto, luzes traseiras a afastar-se",
+   "prompt": "Cinematic realistic night shot from a highway overpass above a German autobahn: a lone European truck drives away into the darkness...",
+   "tags": [
+    "autobahn",
+    "noite",
+    "caminhão",
+    "viaduto",
+    "solidão"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "atemporal (2000s+)",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_159d0344",
+   "arquivo": "fz_de05_159d0344.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Mãos de luvas azuis tiram embrulho de pano/plástico de uma sebe, marcadores amarelos de evidência",
+   "prompt": "Cinematic realistic close-up in daylight: gloved hands of a police investigator part the branches of a dense garden hedge and slowly pull out a bundle...",
+   "tags": [
+    "evidência",
+    "esconderijo",
+    "sebe",
+    "jardim",
+    "polícia",
+    "perícia"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "só mãos",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "atemporal",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_552c6dad",
+   "arquivo": "fz_de05_552c6dad.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Perito mede furo de bala em lateral metálica de caminhão à noite com régua e haste de trajetória, luz azul",
+   "prompt": "Cinematic realistic close-up: a German forensic investigator's gloved hands hold a steel ruler and a thin trajectory rod against a small bullet hole...",
+   "tags": [
+    "perícia",
+    "furo de bala",
+    "caminhão",
+    "noite",
+    "luz azul"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "só mãos",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "2000s+",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_7909d7f4",
+   "arquivo": "fz_de05_7909d7f4.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Pórtico sobre autobahn à noite com câmera de leitura de matrículas (luz vermelha), trânsito em rastos",
+   "prompt": "Cinematic realistic night shot from below of a gray overhead gantry above a German autobahn, a discreet box camera with a faint red infrared glow...",
+   "tags": [
+    "vigilância",
+    "câmera",
+    "matrículas",
+    "autobahn",
+    "noite",
+    "dados"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "2010s",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_b0de1788",
+   "arquivo": "fz_de05_b0de1788.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Unidade especial (SEK) avança em fila ao amanhecer com névoa rumo a casa rural, vistos de costas",
+   "prompt": "Cinematic realistic early dawn in a small village in the German Eifel hills, fog over fields, a German police special unit... seen only from behind...",
+   "tags": [
+    "SEK",
+    "prisão",
+    "amanhecer",
+    "névoa",
+    "aldeia",
+    "polícia"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "de costas, à distância",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "2010s",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_b20b6d92",
+   "arquivo": "fz_de05_b20b6d92.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Transporter de carros ao amanhecer, câmera percorre e pára num carro novo com furo de bala na porta",
+   "prompt": "Cinematic realistic scene at dawn in a German logistics yard: a parked car transporter truck loaded with brand-new cars... small round bullet hole...",
+   "tags": [
+    "transporter",
+    "carro novo",
+    "furo de bala",
+    "amanhecer",
+    "pátio"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "2000s+",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_1c441ebe",
+   "arquivo": "fz_de05_1c441ebe.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Sala de operações policial à noite, mapa da rede de autobahns com alfinetes vermelhos e fios, monitores (texto falso no mapa: usar 0–4 s)",
+   "prompt": "Cinematic realistic scene in a German federal police operations room at night in 2012: a large wall map of the German autobahn network with red pins...",
+   "tags": [
+    "investigação",
+    "sala de situação",
+    "mapa",
+    "BKA",
+    "noite"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "de costas, desfocados",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "2010s",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_b082f226",
+   "arquivo": "fz_de05_b082f226.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Cabine de caminhão à noite na chuva, motorista de boné visto de trás/lado na sombra, caminhões à frente",
+   "prompt": "Cinematic realistic night scene inside the cab of a European long-haul truck on a German autobahn, camera behind the driver's seat: the driver is only a dark silhouette...",
+   "tags": [
+    "caminhoneiro",
+    "cabine",
+    "noite",
+    "chuva",
+    "suspeito"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "silhueta, rosto não identificável (IA)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "2000s+",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_829af35b",
+   "arquivo": "fz_de05_829af35b.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "720x1280",
+   "descricao": "VERTICAL: transporter de carros vem de frente na autobahn molhada à noite e passa",
+   "prompt": "Vertical cinematic realistic night shot on a German autobahn: a large car transporter truck loaded with new cars thunders toward the camera...",
+   "tags": [
+    "transporter",
+    "autobahn",
+    "noite",
+    "chuva",
+    "vertical",
+    "short"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05 Shorts"
+   ],
+   "epoca": "2000s+",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "9:16"
+  },
+  {
+   "id": "fz_de05_b47493ca",
+   "arquivo": "fz_de05_b47493ca.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Área de descanso à noite com chuva, fila de caminhões, motorista caminha de costas",
+   "prompt": "Cinematic realistic night scene at a crowded German autobahn rest area: rows of parked European trucks... a lone truck driver seen only from behind...",
+   "tags": [
+    "área de descanso",
+    "caminhões",
+    "noite",
+    "chuva",
+    "caminhoneiro"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "de costas",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "2000s+",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_a2065095",
+   "arquivo": "fz_de05_a2065095.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Mão no volante de caminhão à noite, faróis contrários (ver folha de contato)",
+   "prompt": "Cinematic realistic close-up at night inside a European truck cab... a man's left hand... grips the large steering wheel...",
+   "tags": [
+    "volante",
+    "caminhão",
+    "noite",
+    "mão",
+    "condução"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "2000s+",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_de05_50e047a9",
+   "arquivo": "fz_de05_50e047a9.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Laboratório forense: mãos de luvas com projéteis/cartuchos e saco de evidência junto a microscópio (etiqueta com texto falso no canto: recortar)",
+   "prompt": "Cinematic realistic scene in a German police forensic lab: gloved hands place small deformed bullet projectiles in labeled evidence bags next to a comparison microscope...",
+   "tags": [
+    "laboratório",
+    "perícia",
+    "projéteis",
+    "microscópio",
+    "evidência"
+   ],
+   "contexto": "Alemanha, autobahn / polícia (sem marcas nem fardas identificáveis)",
+   "rostos": "só mãos",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05"
+   ],
+   "epoca": "2000s+",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_341d859a",
+   "arquivo": "fz_341d859a.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE04",
+   "gerador": "Google Flow",
+   "dur": 10,
+   "res": "720x1280",
+   "descricao": "VERTICAL: telemóvel sobre mesa de madeira à noite, chuva na janela, ecrã acende",
+   "tags": [
+    "telefone",
+    "noite",
+    "chuva",
+    "vertical"
+   ],
+   "contexto": "genérico Europa",
+   "rostos": "nenhum/à distância",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE04"
+   ],
+   "epoca": "atemporal",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "9:16"
+  },
+  {
+   "id": "fz_72c26e12",
+   "arquivo": "fz_72c26e12.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE04",
+   "gerador": "Google Flow",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Cabine telefónica amarela numa praça molhada à noite, câmera aproxima-se",
+   "tags": [
+    "cabine telefónica",
+    "noite",
+    "chuva",
+    "rua"
+   ],
+   "contexto": "genérico Europa",
+   "rostos": "nenhum/à distância",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE04"
+   ],
+   "epoca": "atemporal",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_8927c924",
+   "arquivo": "fz_8927c924.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE04",
+   "gerador": "Google Flow",
+   "dur": 10,
+   "res": "720x1280",
+   "descricao": "VERTICAL: sala de tribunal alemã vazia, luz fria pela janela",
+   "tags": [
+    "tribunal",
+    "vazio",
+    "vertical"
+   ],
+   "contexto": "genérico Europa",
+   "rostos": "nenhum/à distância",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE04"
+   ],
+   "epoca": "atemporal",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "9:16"
+  },
+  {
+   "id": "fz_b3e7895e",
+   "arquivo": "fz_b3e7895e.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE04",
+   "gerador": "Google Flow",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Peritos de fato branco na floresta de outono com fita policial e marcadores",
+   "tags": [
+    "perícia",
+    "floresta",
+    "fita policial",
+    "outono"
+   ],
+   "contexto": "genérico Europa",
+   "rostos": "nenhum/à distância",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE04"
+   ],
+   "epoca": "atemporal",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
   }
  ]
 }
