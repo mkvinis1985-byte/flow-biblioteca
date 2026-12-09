@@ -8,9 +8,10 @@ Clipes de reconstrução gerados por IA (Google Flow / Veo), partilhados pelos c
 - Catálogo: `catalogo.json` (id, arquivo, release, canal_origem, gerador, dur, res, formato, descricao, tags, contexto, rostos, usado_em, pais).
 
 ## Regras de uso
+- ABERTURA (rígido): todo vídeo abre com vídeo em movimento (real do caso ou Flow), nunca cena parada; o clipe de abertura é sempre novo e nunca reutilizado. Ao usar como abertura, gravar em usado_em "<CANAL> EPxx abertura" — esse clipe não pode voltar a abrir nenhum vídeo.
 - Usar quando não houver imagem real que sirva e o clipe couber no contexto (ex.: milícia PRL só Leste europeu).
 - Rosto gerado visível ou cena que possa passar por real: etiqueta discreta "rekonstrukcja"/"Rekonstruktion" + caixa de IA no upload. Nunca como imagem de vítima/suspeito real.
-- Reusar o que tiver ligação com o episódio, quantos clipes ele pedir. Só evitar que muitos clipes de um episódio reapareçam no seguinte e repetir o mesmo clipe no mesmo vídeo: o canal não pode parecer feito em massa.
+- Fora da abertura: reusar o que tiver ligação com o episódio, quantos clipes ele pedir. Clímax e cena da capa de preferência novos; ao reusar, variar trecho/enquadramento/velocidade; clipe que foi destaque não volta como destaque; evitar muitos clipes de um episódio no seguinte e o mesmo clipe 2x no mesmo vídeo. O canal não pode parecer feito em massa.
 - Ao usar: acrescentar "<CANAL> EPxx" em `usado_em`.
 
 ## Subir clipes novos
