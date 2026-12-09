@@ -977,7 +977,7 @@
    "rostos": "nenhum",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
-    "FZ DE05 (abertura — exclusivo, não reutilizar como abertura)"
+    "FZ DE05 (impacto do vidro 0:08 — exclusivo, não reutilizar como abertura)"
    ],
    "epoca": "2000s",
    "pais": "DE",
@@ -1235,7 +1235,8 @@
    "rostos": "nenhum",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
-    "FZ DE05 Shorts"
+    "FZ DE05 Shorts",
+    "FZ DE05 Short S1 (abertura)"
    ],
    "epoca": "2000s+",
    "pais": "DE",
@@ -1706,6 +1707,35 @@
    "rotulo_obrigatorio": "sim (rekonstrukcja)",
    "epoca": "anos 90",
    "pais": "Polónia"
+  },
+  {
+   "id": "fz_de05_06e88e11",
+   "arquivo": "fz_de05_06e88e11.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE05",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Mulher dirige à noite na autobahn com chuva fina, vista de trás (sem rosto), mãos no volante, caminhões e faróis à frente",
+   "prompt": "Cinematic realistic night shot from the back seat of a car driving on a German autobahn in November, over the shoulder of a woman driver seen from behind (no face visible)... No text, no logos, no readable license plates.",
+   "tags": [
+    "autobahn",
+    "noite",
+    "carro",
+    "chuva",
+    "motorista",
+    "abertura"
+   ],
+   "contexto": "Alemanha, autobahn à noite",
+   "rostos": "nenhum (mulher de costas)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE05 (abertura 0:00 — exclusivo, não reutilizar como abertura)"
+   ],
+   "epoca": "2000s",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
   }
  ]
 }
