@@ -478,7 +478,8 @@
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
     "FZ DE03",
-    "AM EP36"
+    "AM EP36",
+    "AM EP35"
    ],
    "epoca": "anos 1980",
    "pais": "DE",
@@ -622,7 +623,8 @@
    "rostos": "sem rostos",
    "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
    "usado_em": [
-    "AM EP36"
+    "AM EP36",
+    "AM EP35"
    ],
    "epoca": "anos 1970–90",
    "pais": "geral",
@@ -649,7 +651,8 @@
    "rostos": "sem rostos",
    "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
    "usado_em": [
-    "AM EP36"
+    "AM EP36",
+    "AM EP35"
    ],
    "epoca": "anos 1970–90",
    "pais": "PL",
@@ -676,7 +679,8 @@
    "rostos": "só mão",
    "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
    "usado_em": [
-    "AM EP36"
+    "AM EP36",
+    "AM EP35"
    ],
    "epoca": "anos 1970–90",
    "pais": "geral",
@@ -886,7 +890,8 @@
    "rostos": "sem rostos",
    "rotulo_obrigatorio": "só se puder passar por real",
    "usado_em": [
-    "AM EP36"
+    "AM EP36",
+    "AM EP35"
    ],
    "epoca": "intemporal",
    "pais": "geral"
@@ -938,7 +943,8 @@
    "rostos": "sem rostos",
    "rotulo_obrigatorio": "só se puder passar por real",
    "usado_em": [
-    "AM EP36"
+    "AM EP36",
+    "AM EP35"
    ],
    "epoca": "intemporal",
    "pais": "geral"
@@ -1546,7 +1552,8 @@
    "rostos": "silhuetas em contraluz",
    "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
    "usado_em": [
-    "AM EP36"
+    "AM EP36",
+    "AM EP35"
    ],
    "epoca": "anos 2000 / atual",
    "pais": "PL"
