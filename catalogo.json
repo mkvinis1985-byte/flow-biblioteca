@@ -806,7 +806,9 @@
    "contexto": "genérico, atmosfera",
    "rostos": "sem rostos",
    "rotulo_obrigatorio": "só se puder passar por real",
-   "usado_em": [],
+   "usado_em": [
+    "AM EP36"
+   ],
    "epoca": "intemporal",
    "pais": "geral"
   },
@@ -831,7 +833,9 @@
    "contexto": "genérico, atmosfera",
    "rostos": "sem rostos",
    "rotulo_obrigatorio": "só se puder passar por real",
-   "usado_em": [],
+   "usado_em": [
+    "AM EP36"
+   ],
    "epoca": "intemporal",
    "pais": "geral"
   },
@@ -933,7 +937,9 @@
    "contexto": "genérico, atmosfera",
    "rostos": "sem rostos",
    "rotulo_obrigatorio": "só se puder passar por real",
-   "usado_em": [],
+   "usado_em": [
+    "AM EP36"
+   ],
    "epoca": "intemporal",
    "pais": "geral"
   },
@@ -1376,7 +1382,8 @@
    "rostos": "nenhum/à distância",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
-    "FZ DE04"
+    "FZ DE04",
+    "AM EP36"
    ],
    "epoca": "atemporal",
    "pais": "DE",
