@@ -1,10 +1,777 @@
 {
-  "clipes": [
-    {"id": "pl0001", "ficheiro": "pl0001_carro_noite_neve.mp4", "release": "clipes-2026-12", "modelo": "veo-3.1-lite", "dur": 8, "res": "1280x720",
-     "pais": "geral", "tags": ["noite", "neve", "carro", "rua", "anos90"], "rosto": false,
-     "descricao": "Carro a sair de noite numa rua com neve, luzes dos faróis.", "usos": []},
-    {"id": "pl0002", "ficheiro": "pl0002_fuga_policia_blocos.mp4", "release": "clipes-2026-12", "modelo": "veo-3.1-lite", "dur": 8, "res": "1280x720",
-     "pais": "pl", "tags": ["noite", "neve", "perseguicao", "policia", "lanternas", "blocos", "anos90"], "rosto": true,
-     "descricao": "Homem foge de dois polícias com lanternas entre blocos, salta vedação. Rosto visível: etiqueta 'rekonstrukcja'. Melhor trecho ~0-5 s.", "usos": []}
-  ]
+ "clipes": [
+  {
+   "id": "am_przysiega",
+   "arquivo": "am_przysiega.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Mão com crucifixo e folha com gotas de sangue à luz de vela",
+   "tags": [
+    "interior",
+    "noite",
+    "religião",
+    "juramento",
+    "sangue",
+    "vela"
+   ],
+   "contexto": "PL anos 70; serve qualquer país/época sem identificação",
+   "rostos": "nenhum rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33"
+   ],
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_droga",
+   "arquivo": "am_droga.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Interior de ônibus antigo à noite, homem com crucifixo e vela, neve na janela",
+   "tags": [
+    "ônibus",
+    "noite",
+    "inverno",
+    "religião"
+   ],
+   "contexto": "Europa Leste anos 70",
+   "rostos": "silhuetas",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33"
+   ],
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_autobus",
+   "arquivo": "am_autobus.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Três pessoas caminhando numa estrada com neve à noite",
+   "tags": [
+    "estrada",
+    "neve",
+    "noite",
+    "caminhada",
+    "inverno"
+   ],
+   "contexto": "genérico Europa",
+   "rostos": "de costas",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33"
+   ],
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_pasterka",
+   "arquivo": "am_pasterka.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Pessoas a caminho de igreja de tijolo à noite com neve, ônibus vermelho antigo",
+   "tags": [
+    "igreja",
+    "missa",
+    "natal",
+    "neve",
+    "ônibus"
+   ],
+   "contexto": "Polônia anos 70 (ônibus San)",
+   "rostos": "de costas",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33"
+   ],
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_matka",
+   "arquivo": "am_matka.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Mulher idosa com lenço à janela de casa de madeira, vela, neve",
+   "tags": [
+    "espera",
+    "luto",
+    "mãe",
+    "janela",
+    "inverno"
+   ],
+   "contexto": "Europa Leste rural",
+   "rostos": "rosto gerado",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33"
+   ],
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_milicja",
+   "arquivo": "am_milicja.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Furgão da milícia com luz azul aproximando-se de ônibus na neve",
+   "tags": [
+    "polícia",
+    "acidente",
+    "inverno",
+    "ônibus"
+   ],
+   "contexto": "PRL (milícia) — só Leste europeu",
+   "rostos": "sem rostos",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [],
+   "NAO_USAR": "Letreiro em cirílico ucraniano „ПОЛІЦІЯ” legível no veículo (auditoria AM 07/12). Só serve em plano muito curto e escuro, ou não usar.",
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_oltarz",
+   "arquivo": "am_oltarz.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Altar caseiro com ícone de N. Sra. de Częstochowa, rosário, dinheiro a passar de mão",
+   "tags": [
+    "suborno",
+    "religião",
+    "dinheiro",
+    "altar"
+   ],
+   "contexto": "Polônia católica",
+   "rostos": "mãos",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33"
+   ],
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_river",
+   "arquivo": "am_river.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Rio com margens de salgueiros, inverno/início de primavera, névoa",
+   "tags": [
+    "rio",
+    "afogamento",
+    "paisagem",
+    "névoa"
+   ],
+   "contexto": "genérico Europa",
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33"
+   ],
+   "epoca": "atemporal (inverno, neve)",
+   "pais": "genérico Europa",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_sad",
+   "arquivo": "am_sad.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Tribunal lotado anos 70, juízes, águia polaca na parede, máquina de escrever",
+   "tags": [
+    "tribunal",
+    "julgamento",
+    "processo"
+   ],
+   "contexto": "Polônia PRL (águia sem coroa)",
+   "rostos": "rostos gerados",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33"
+   ],
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_magnetofon",
+   "arquivo": "am_magnetofon.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Gravador de bobina em mesa de casa rural, lamparina",
+   "tags": [
+    "gravação",
+    "prova",
+    "interrogatório",
+    "anos 70"
+   ],
+   "contexto": "genérico anos 60–80",
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33",
+    "FZ DE03"
+   ],
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_wesele",
+   "arquivo": "am_wesele.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Mulheres a preparar comida numa cozinha de casamento rural",
+   "tags": [
+    "casamento",
+    "festa",
+    "aldeia",
+    "cozinha"
+   ],
+   "contexto": "Polônia rural anos 70",
+   "rostos": "rostos gerados",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33"
+   ],
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_wigilia",
+   "arquivo": "am_wigilia.mp4",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP33",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "descricao": "Família partilha opłatek em mesa de Natal com velas",
+   "tags": [
+    "natal",
+    "família",
+    "ceia",
+    "tradição"
+   ],
+   "contexto": "Polônia (opłatek)",
+   "rostos": "mãos",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP33"
+   ],
+   "epoca": "anos 1970–80",
+   "pais": "PL",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_suche_wald",
+   "arquivo": "fz_suche_wald.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE03",
+   "gerador": "Google Flow · Omni Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "rostos": "nenhum identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE03",
+    "FZ DE04"
+   ],
+   "descricao": "Policiais de casaco verde com cão de busca caminham por floresta de abetos com névoa (busca, anos 80)",
+   "tags": [
+    "busca",
+    "polícia",
+    "floresta",
+    "névoa",
+    "anos 80"
+   ],
+   "contexto": "Alemanha/Europa Central anos 70–80 (uniformes genéricos verdes)",
+   "epoca": "anos 1980",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_fahrrad_see",
+   "arquivo": "fz_fahrrad_see.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE03",
+   "gerador": "Google Flow · Omni Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "rostos": "nenhum identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE03"
+   ],
+   "descricao": "Bicicleta infantil vermelha parada no apoio num caminho à beira de lago ao entardecer, névoa",
+   "tags": [
+    "bicicleta",
+    "criança",
+    "lago",
+    "desaparecimento",
+    "entardecer"
+   ],
+   "contexto": "genérico Europa",
+   "epoca": "atemporal",
+   "pais": "genérico Europa",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_tonband_taste",
+   "arquivo": "fz_tonband_taste.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE03",
+   "gerador": "Google Flow · Omni Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "rostos": "nenhum identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE03"
+   ],
+   "descricao": "Dedo prime tecla de gravador de bobina numa bancada de técnico (ferro de solda, bobinas de fio, VU)",
+   "tags": [
+    "gravação",
+    "prova",
+    "gravador",
+    "técnico",
+    "anos 70"
+   ],
+   "contexto": "genérico anos 60–80",
+   "epoca": "anos 1970–80",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_kiste_wald",
+   "arquivo": "fz_kiste_wald.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE03",
+   "gerador": "Google Flow · Omni Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "rostos": "nenhum identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE03"
+   ],
+   "descricao": "Caixa de madeira com tubos de ventilação semienterrada numa clareira de floresta escura",
+   "tags": [
+    "caixa",
+    "floresta",
+    "sequestro",
+    "esconderijo",
+    "noite"
+   ],
+   "contexto": "genérico Europa (caso Ursula Herrmann)",
+   "epoca": "anos 1980",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_telefonzelle_kassette",
+   "arquivo": "fz_telefonzelle_kassette.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE03",
+   "gerador": "Google Flow · Omni Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "descricao": "Mãos de luva seguram leitor de cassetes junto ao auscultador numa cabine telefónica à noite, chuva no vidro, moedas",
+   "tags": [
+    "telefone",
+    "chantagem",
+    "cabine",
+    "noite",
+    "cassete",
+    "anos 80"
+   ],
+   "contexto": "genérico Europa anos 70–80",
+   "rostos": "nenhum (homem de costas)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE03"
+   ],
+   "epoca": "anos 1980",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_ermittlerbuero",
+   "arquivo": "fz_ermittlerbuero.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE03",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "descricao": "Escritório de investigação anos 80 à noite: mesa com dossiês, fotos P&B, telefone de disco, máquina de escrever; mãos espalham fotos e prendem nota num mapa com fios vermelhos",
+   "tags": [
+    "investigação",
+    "polícia",
+    "escritório",
+    "dossiê",
+    "quadro",
+    "anos 80",
+    "noite"
+   ],
+   "contexto": "genérico Europa anos 70–80 (sem marcas, sem fardas identificáveis)",
+   "rostos": "nenhum (só mãos)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE03"
+   ],
+   "epoca": "anos 1980",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_erpresserbrief",
+   "arquivo": "fz_erpresserbrief.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE03",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "descricao": "Mãos de luva de couro recortam letras de jornal e colam numa folha para carta anónima, candeeiro de mesa, cola",
+   "tags": [
+    "chantagem",
+    "carta anónima",
+    "extorsão",
+    "sequestro",
+    "mãos",
+    "noite"
+   ],
+   "contexto": "genérico Europa anos 70–80 (sem marcas, sem fardas identificáveis)",
+   "rostos": "nenhum (só mãos)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE03"
+   ],
+   "epoca": "anos 1980",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_spurensuche_wald",
+   "arquivo": "fz_spurensuche_wald.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE03",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "descricao": "Investigador com lanterna examina chão de floresta com névoa à noite e coloca marcador amarelo de prova nº 3",
+   "tags": [
+    "investigação",
+    "prova",
+    "floresta",
+    "polícia",
+    "lanterna",
+    "noite",
+    "névoa"
+   ],
+   "contexto": "genérico Europa anos 70–80 (sem marcas, sem fardas identificáveis)",
+   "rostos": "nenhum (do peito para baixo)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE03",
+    "FZ DE04"
+   ],
+   "epoca": "atemporal",
+   "pais": "genérico Europa",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_flucht_wald",
+   "arquivo": "fz_flucht_wald.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE03",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "descricao": "Perseguição noturna: pernas e botas de homem a correr na floresta de pinheiros, duas lanternas atrás entre névoa",
+   "tags": [
+    "perseguição",
+    "fuga",
+    "floresta",
+    "noite",
+    "lanterna",
+    "tensão"
+   ],
+   "contexto": "genérico Europa anos 70–80 (sem marcas, sem fardas identificáveis)",
+   "rostos": "nenhum (só pernas)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE03"
+   ],
+   "epoca": "atemporal (implica perseguição/fuga)",
+   "pais": "genérico Europa",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_observation_auto",
+   "arquivo": "fz_observation_auto.mp4",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE03",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "descricao": "Vigilância: silhueta de homem dentro de carro antigo à noite, chuva no para-brisas, observa casa iluminada, cigarro",
+   "tags": [
+    "vigilância",
+    "carro",
+    "noite",
+    "chuva",
+    "suspeito",
+    "casa",
+    "tensão"
+   ],
+   "contexto": "genérico Europa anos 70–80 (sem marcas, sem fardas identificáveis)",
+   "rostos": "silhueta de perfil na sombra, pessoa fictícia (IA)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE03"
+   ],
+   "epoca": "anos 1980",
+   "pais": "DE",
+   "release": "clipes-2026-12",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_cela_interrogatorio",
+   "arquivo": "am_cela_interrogatorio.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Sala de interrogatório vazia, mesa, cigarro a fumegar, lâmpada e janela gradeada",
+   "tags": [
+    "interrogatório",
+    "polícia",
+    "interior",
+    "prisão",
+    "fumo"
+   ],
+   "contexto": "Europa Leste anos 70–90",
+   "rostos": "sem rostos",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [],
+   "epoca": "anos 1970–90",
+   "pais": "geral",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_klatka_schodowa",
+   "arquivo": "am_klatka_schodowa.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Escada escura de prédio antigo, luz fluorescente, paredes descascadas",
+   "tags": [
+    "prédio",
+    "escada",
+    "noite",
+    "bloco",
+    "interior"
+   ],
+   "contexto": "bloco do Leste europeu",
+   "rostos": "sem rostos",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [],
+   "epoca": "anos 1970–90",
+   "pais": "PL",
+   "formato": "16:9"
+  },
+  {
+   "id": "fz_ermittler_fotos",
+   "arquivo": "fz_ermittler_fotos.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1920x1080",
+   "descricao": "Mão com luva sobre mesa de investigador: fotos, telefone de disco, mapa, caneca",
+   "tags": [
+    "investigação",
+    "fotos",
+    "provas",
+    "escritório",
+    "telefone"
+   ],
+   "contexto": "genérico anos 70–90",
+   "rostos": "só mão",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [],
+   "epoca": "anos 1970–90",
+   "pais": "geral",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_kopanie_las",
+   "arquivo": "am_kopanie_las.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Homem a cavar uma cova na floresta à noite, de costas, névoa",
+   "tags": [
+    "floresta",
+    "noite",
+    "cova",
+    "enterro",
+    "corpo"
+   ],
+   "contexto": "genérico Europa",
+   "rostos": "de costas",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [],
+   "epoca": "anos 1970–90",
+   "pais": "geral",
+   "formato": "16:9"
+  },
+  {
+   "id": "am_bagaznik_las",
+   "arquivo": "am_bagaznik_las.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "",
+   "gerador": "Google Flow · Omni 1.2 Flash",
+   "dur": 10,
+   "res": "1280x720",
+   "descricao": "Sedan parado numa estrada molhada na floresta à noite, porta-malas a abrir",
+   "tags": [
+    "carro",
+    "porta-malas",
+    "floresta",
+    "noite",
+    "corpo"
+   ],
+   "contexto": "genérico Europa",
+   "rostos": "sem rostos",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [],
+   "epoca": "anos 1970–90",
+   "pais": "geral",
+   "formato": "16:9"
+  },
+  {
+   "id": "pl0001_carro_noite_neve",
+   "arquivo": "pl0001_carro_noite_neve.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "teste 09/12",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Carro a sair de noite numa rua com neve, faróis",
+   "tags": [
+    "noite",
+    "neve",
+    "carro",
+    "rua",
+    "fuga"
+   ],
+   "contexto": "genérico Europa",
+   "rostos": "sem rostos",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [],
+   "epoca": "anos 1970–90",
+   "pais": "geral",
+   "formato": "16:9"
+  },
+  {
+   "id": "pl0002_fuga_policia_blocos",
+   "arquivo": "pl0002_fuga_policia_blocos.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "teste 09/12",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "descricao": "Homem foge de dois polícias com lanternas entre blocos, salta vedação (melhor trecho 0–5 s)",
+   "tags": [
+    "noite",
+    "neve",
+    "perseguição",
+    "polícia",
+    "lanternas",
+    "bloco"
+   ],
+   "contexto": "bloco do Leste europeu anos 90",
+   "rostos": "rosto visível (gerado)",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [],
+   "epoca": "anos 1970–90",
+   "pais": "PL",
+   "formato": "16:9"
+  }
+ ]
 }

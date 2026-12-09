@@ -1,7 +1,22 @@
 # flow-biblioteca
 
-Clipes de reconstrução gerados por IA (Google Flow / Veo) usados nos canais de documentário.
-Todas as cenas são **reconstruções geradas por IA**, não imagens reais.
+Clipes de reconstrução gerados por IA (Google Flow / Veo), partilhados pelos canais do dono
+(AM = Akta Milczenia, FZ = Fallzeichen, ...). **Todas as cenas são reconstruções geradas por IA.**
 
-- Vídeos: anexos dos Releases (`clipes-AAAA-MM`).
-- Catálogo: `catalogo.json` (id, ficheiro, release, tags, modelo, prompt, usos).
+- Vídeos: anexos do Release do mês (`clipes-AAAA-MM`).
+  Baixar: `curl -sSL -o X.mp4 https://github.com/mkvinis1985-byte/flow-biblioteca/releases/download/<release>/<arquivo>`
+- Catálogo: `catalogo.json` (id, arquivo, release, canal_origem, gerador, dur, res, formato, descricao, tags, contexto, rostos, usado_em, pais).
+
+## Regras de uso
+- Usar quando não houver imagem real que sirva e o clipe couber no contexto (ex.: milícia PRL só Leste europeu).
+- Rosto gerado visível ou cena que possa passar por real: etiqueta discreta "rekonstrukcja"/"Rekonstruktion" + caixa de IA no upload. Nunca como imagem de vítima/suspeito real.
+- Não repetir o mesmo clipe em planos seguidos; o mesmo clipe não entra em 2 episódios seguidos do mesmo canal e no máximo 3 vezes no total.
+- Ao usar: acrescentar "<CANAL> EPxx" em `usado_em`.
+
+## Subir clipes novos
+1. No Flow: baixar em 720p (Tamanho original) → vai para a pasta Downloads do PC.
+2. Copiar o ficheiro para o ambiente de trabalho e renomear `<canal>_<nome>.mp4` (ex.: `am_fuga_bloki.mp4`, `fz_tatort_nacht.mp4`; vertical: sufixo `_v`).
+3. Criar ramo `entrada-AAAAMMDD<canal><letra>` com os vídeos na pasta `entrada/`, push.
+   O workflow `arquivar clipes` (grátis, repo público) anexa-os ao Release do mês e apaga o ramo.
+4. Acrescentar as entradas no `catalogo.json` (no main) e confirmar que o anexo existe.
+Nunca pôr vídeos no main nem noutros repositórios.
