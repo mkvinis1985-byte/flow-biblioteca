@@ -10,7 +10,7 @@ Clipes de reconstrução gerados por IA (Google Flow / Veo), partilhados pelos c
 ## Regras de uso
 - Usar quando não houver imagem real que sirva e o clipe couber no contexto (ex.: milícia PRL só Leste europeu).
 - Rosto gerado visível ou cena que possa passar por real: etiqueta discreta "rekonstrukcja"/"Rekonstruktion" + caixa de IA no upload. Nunca como imagem de vítima/suspeito real.
-- Não repetir o mesmo clipe em planos seguidos; o mesmo clipe não entra em 2 episódios seguidos do mesmo canal e no máximo 3 vezes no total.
+- Reusar o que tiver ligação com o episódio, quantos clipes ele pedir. Só evitar que muitos clipes de um episódio reapareçam no seguinte e repetir o mesmo clipe no mesmo vídeo: o canal não pode parecer feito em massa.
 - Ao usar: acrescentar "<CANAL> EPxx" em `usado_em`.
 
 ## Subir clipes novos
