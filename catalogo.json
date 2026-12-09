@@ -1416,6 +1416,140 @@
    "pais": "DE",
    "release": "clipes-2026-12",
    "formato": "16:9"
+  },
+  {
+   "id": "am_sad_swiadek_rece",
+   "arquivo": "am_sad_swiadek_rece.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP36",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "descricao": "Tribunal: testemunha de costas, mãos tremendo no parapeito (placa \"1\" no canto sup. dir.)",
+   "tags": [
+    "tribunal",
+    "testemunha",
+    "mãos",
+    "medo"
+   ],
+   "contexto": "tribunal polaco atual",
+   "rostos": "de costas",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP36 abertura"
+   ],
+   "epoca": "anos 2000 / atual",
+   "pais": "PL"
+  },
+  {
+   "id": "am_odpust_ojciec_czeka",
+   "arquivo": "am_odpust_ojciec_czeka.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP36",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "descricao": "Noite após festa paroquial, igreja de duas torres, homem de costas junto a carro com porta aberta",
+   "tags": [
+    "igreja",
+    "noite",
+    "espera",
+    "pai",
+    "festa"
+   ],
+   "contexto": "cidade pequena PL 2000",
+   "rostos": "de costas",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP36"
+   ],
+   "epoca": "anos 2000 / atual",
+   "pais": "PL"
+  },
+  {
+   "id": "am_droga_noc_dwa_auta",
+   "arquivo": "am_droga_noc_dwa_auta.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP36",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "descricao": "Estrada rural à noite: Fiat 125p para no acostamento, sedan atrás, silhuetas contra faróis",
+   "tags": [
+    "estrada",
+    "noite",
+    "carro",
+    "fiat",
+    "faróis"
+   ],
+   "contexto": "Mazóvia 2000",
+   "rostos": "silhuetas",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP36"
+   ],
+   "epoca": "anos 2000 / atual",
+   "pais": "PL"
+  },
+  {
+   "id": "am_dzialka_szyba",
+   "arquivo": "am_dzialka_szyba.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP36",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "descricao": "Działka à noite: casa de madeira, fogueira, carrinha branca, janela estilhaça",
+   "tags": [
+    "działka",
+    "noite",
+    "fogueira",
+    "vidro",
+    "festa"
+   ],
+   "contexto": "PL 2000",
+   "rostos": "silhuetas",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP36"
+   ],
+   "epoca": "anos 2000 / atual",
+   "pais": "PL"
+  },
+  {
+   "id": "am_las_poszukiwania_swit",
+   "arquivo": "am_las_poszukiwania_swit.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP36",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "descricao": "Busca policial em pinhal ao amanhecer com lanternas (contraluz)",
+   "tags": [
+    "floresta",
+    "busca",
+    "polícia",
+    "lanternas",
+    "amanhecer"
+   ],
+   "contexto": "Mazóvia atual",
+   "rostos": "silhuetas em contraluz",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "usado_em": [
+    "AM EP36"
+   ],
+   "epoca": "anos 2000 / atual",
+   "pais": "PL"
   }
  ]
 }
