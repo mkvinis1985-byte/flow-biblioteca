@@ -230,7 +230,8 @@
    "rostos": "rostos gerados",
    "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
    "usado_em": [
-    "AM EP33"
+    "AM EP33",
+    "AM EP37"
    ],
    "epoca": "anos 1970–80",
    "pais": "PL",
@@ -595,7 +596,8 @@
    "rostos": "silhueta de perfil na sombra, pessoa fictícia (IA)",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
-    "FZ DE03"
+    "FZ DE03",
+    "AM EP37"
    ],
    "epoca": "anos 1980",
    "pais": "DE",
@@ -758,7 +760,9 @@
    "contexto": "genérico Europa",
    "rostos": "sem rostos",
    "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
-   "usado_em": [],
+   "usado_em": [
+    "AM EP37"
+   ],
    "epoca": "anos 1970–90",
    "pais": "geral",
    "formato": "16:9"
@@ -784,7 +788,9 @@
    "contexto": "bloco do Leste europeu anos 90",
    "rostos": "rosto visível (gerado)",
    "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
-   "usado_em": [],
+   "usado_em": [
+    "AM EP37"
+   ],
    "epoca": "anos 1970–90",
    "pais": "PL",
    "formato": "16:9"
@@ -999,7 +1005,8 @@
    "rostos": "nenhum",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
-    "FZ DE05"
+    "FZ DE05",
+    "AM EP37"
    ],
    "epoca": "atemporal (2000s+)",
    "pais": "DE",
@@ -1056,7 +1063,8 @@
    "rostos": "só mãos",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
-    "FZ DE05"
+    "FZ DE05",
+    "AM EP37"
    ],
    "epoca": "2000s+",
    "pais": "DE",
@@ -1255,7 +1263,8 @@
    "rostos": "de costas",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
-    "FZ DE05"
+    "FZ DE05",
+    "AM EP37"
    ],
    "epoca": "2000s+",
    "pais": "DE",
@@ -1283,7 +1292,8 @@
    "rostos": "sem rosto",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
-    "FZ DE05"
+    "FZ DE05",
+    "AM EP37"
    ],
    "epoca": "2000s+",
    "pais": "DE",
@@ -1311,7 +1321,8 @@
    "rostos": "só mãos",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
-    "FZ DE05"
+    "FZ DE05",
+    "AM EP37"
    ],
    "epoca": "2000s+",
    "pais": "DE",
@@ -1557,6 +1568,144 @@
    ],
    "epoca": "anos 2000 / atual",
    "pais": "PL"
+  },
+  {
+   "id": "am_ep37_gama_polonez_ulica",
+   "arquivo": "am_ep37_gama_polonez_ulica.mp4",
+   "descricao": "Rua da Wola (Varsóvia) 1999, eléctrico, sedan prateado anos 90 pára à porta de restaurante (letreiro WOLA); fumo do escape; condutor só silhueta",
+   "tags": [
+    "rua",
+    "Varsóvia",
+    "carro",
+    "anos 90",
+    "restaurante",
+    "abertura"
+   ],
+   "contexto": "máfia/crime anos 90, Polónia",
+   "rostos": "sem rostos (peões ao longe)",
+   "usado_em": [
+    "AM EP37 abertura (exclusivo — não reutilizar como abertura)"
+   ],
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow (Veo 3.1 Lite)",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "rotulo_obrigatorio": "sim (rekonstrukcja)",
+   "epoca": "anos 90",
+   "pais": "Polónia"
+  },
+  {
+   "id": "am_restauracja_po_strzelaninie",
+   "arquivo": "am_restauracja_po_strzelaninie.mp4",
+   "descricao": "Interior de restaurante anos 90 vazio após tiroteio: cadeiras caídas, toalha xadrez, vidro partido no chão, luz fria; sem corpos nem sangue",
+   "tags": [
+    "restaurante",
+    "crime",
+    "vidro",
+    "interior",
+    "anos 90",
+    "vazio"
+   ],
+   "contexto": "máfia/crime anos 90, Polónia",
+   "rostos": "sem pessoas",
+   "usado_em": [
+    "AM EP37 (clímax/capa)"
+   ],
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow (Veo 3.1 Lite)",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "rotulo_obrigatorio": "sim (rekonstrukcja)",
+   "epoca": "anos 90",
+   "pais": "Polónia"
+  },
+  {
+   "id": "am_spalony_samochod_las",
+   "arquivo": "am_spalony_samochod_las.mp4",
+   "descricao": "Carro queimado a fumegar num caminho de pinhal (arredores de Varsóvia), sem pessoas nem matrícula",
+   "tags": [
+    "carro queimado",
+    "floresta",
+    "prova",
+    "fuga",
+    "anos 90"
+   ],
+   "contexto": "máfia/crime anos 90, Polónia",
+   "rostos": "sem pessoas",
+   "usado_em": [
+    "AM EP37"
+   ],
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow (Veo 3.1 Lite)",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "rotulo_obrigatorio": "sim (rekonstrukcja)",
+   "epoca": "anos 90",
+   "pais": "Polónia"
+  },
+  {
+   "id": "am_oblawa_swit_blok",
+   "arquivo": "am_oblawa_swit_blok.mp4",
+   "descricao": "Rusga policial ao amanhecer: carros e carrinha param frente a bloco; agentes de costas entram na escada. ATENÇÃO: carimbo de data/hora queimado no canto inferior esquerdo (recortar)",
+   "tags": [
+    "polícia",
+    "rusga",
+    "amanhecer",
+    "bloco",
+    "detenção",
+    "anos 90"
+   ],
+   "contexto": "máfia/crime anos 90, Polónia",
+   "rostos": "de costas / ao longe",
+   "usado_em": [
+    "AM EP37"
+   ],
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow (Veo 3.1 Lite)",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "rotulo_obrigatorio": "sim (rekonstrukcja)",
+   "epoca": "anos 90",
+   "pais": "Polónia"
+  },
+  {
+   "id": "am_szpital_korytarz_noc",
+   "arquivo": "am_szpital_korytarz_noc.mp4",
+   "descricao": "Corredor de hospital antigo (paredes verdes) à noite, posto de enfermagem vazio, porta entreaberta ao fundo; carimbo de data queimado na margem esquerda (recortar)",
+   "tags": [
+    "hospital",
+    "corredor",
+    "noite",
+    "vazio",
+    "tensão"
+   ],
+   "contexto": "máfia/crime anos 90, Polónia",
+   "rostos": "sem pessoas",
+   "usado_em": [
+    "AM EP37"
+   ],
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow (Veo 3.1 Lite)",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "rotulo_obrigatorio": "sim (rekonstrukcja)",
+   "epoca": "anos 90",
+   "pais": "Polónia"
   }
  ]
 }
