@@ -1,0 +1,26 @@
+name: arquivar clipes
+# Recebe clipes num ramo "entrada-*", anexa-os ao release do mês e apaga o ramo
+# (assim os vídeos não ficam no histórico do git). Repositório público = minutos grátis.
+on:
+  push:
+    branches: ['entrada-*']
+permissions:
+  contents: write
+jobs:
+  arquivar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RAMO: ${{ github.ref_name }}
+        run: |
+          set -e
+          TAG="clipes-$(date -u +%Y-%m)"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Clipes Flow de $TAG" --target main
+          shopt -s nullglob
+          for f in entrada/*.mp4; do
+            gh release upload "$TAG" "$f" --clobber
+            echo "OK $(basename "$f") -> $TAG"
+          done
+          git push origin --delete "$RAMO"

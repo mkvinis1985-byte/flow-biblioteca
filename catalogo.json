@@ -1,0 +1,10 @@
+{
+  "clipes": [
+    {"id": "pl0001", "ficheiro": "pl0001_carro_noite_neve.mp4", "release": "clipes-2026-12", "modelo": "veo-3.1-lite", "dur": 8, "res": "1280x720",
+     "pais": "geral", "tags": ["noite", "neve", "carro", "rua", "anos90"], "rosto": false,
+     "descricao": "Carro a sair de noite numa rua com neve, luzes dos faróis.", "usos": []},
+    {"id": "pl0002", "ficheiro": "pl0002_fuga_policia_blocos.mp4", "release": "clipes-2026-12", "modelo": "veo-3.1-lite", "dur": 8, "res": "1280x720",
+     "pais": "pl", "tags": ["noite", "neve", "perseguicao", "policia", "lanternas", "blocos", "anos90"], "rosto": true,
+     "descricao": "Homem foge de dois polícias com lanternas entre blocos, salta vedação. Rosto visível: etiqueta 'rekonstrukcja'. Melhor trecho ~0-5 s.", "usos": []}
+  ]
+}
