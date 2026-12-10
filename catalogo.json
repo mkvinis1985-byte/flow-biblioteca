@@ -1384,7 +1384,8 @@
    "rostos": "nenhum/à distância",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
    "usado_em": [
-    "FZ DE04"
+    "FZ DE04",
+    "FZ DE06"
    ],
    "epoca": "atemporal",
    "pais": "DE",
@@ -2298,7 +2299,8 @@
    ],
    "rostos": "de costas",
    "usado_em": [
-    "AM EP37 C802"
+    "AM EP37 C802",
+    "FZ DE06"
    ]
   },
   {
@@ -2323,7 +2325,8 @@
    ],
    "rostos": "nenhum rosto",
    "usado_em": [
-    "AM EP37 C805"
+    "AM EP37 C805",
+    "FZ DE06"
    ]
   },
   {
@@ -2453,6 +2456,111 @@
    "usado_em": [
     "AM EP37 C708"
    ]
+  },
+  {
+   "id": "fz_nb_bergdorf_kalabrien_veo",
+   "arquivo": "fz_nb_bergdorf_kalabrien_veo.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Veo 3.1 Lite (imagem Nano Banana como 1º frame)",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "descricao": "A poor mountain village in Calabria, grey stone and unfinished concrete houses stacked on a steep slope, Aspromonte mountains, overcast sky, empty street",
+   "tags": [
+    "bergdorf",
+    "kalabrien"
+   ],
+   "rostos": "nenhum visível (de costas/longe)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_gerichtsflur_it_veo",
+   "arquivo": "fz_nb_gerichtsflur_it_veo.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Veo 3.1 Lite (imagem Nano Banana como 1º frame)",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "descricao": "A corridor of an Italian courthouse, lawyers in black robes walking away, marble floor, daylight, seen from behind",
+   "tags": [
+    "gerichtsflur",
+    "it"
+   ],
+   "rostos": "nenhum visível (de costas/longe)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_hinweis_1991_veo",
+   "arquivo": "fz_nb_hinweis_1991_veo.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Veo 3.1 Lite (imagem Nano Banana como 1º frame)",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "descricao": "Spring 1991, a quiet street in a German Ruhr area town at dusk, row of 1960s brick apartment buildings, parked late-1980s cars (Opel Kadett, VW Golf II, Mercedes W123), two plainclothes detectives in beige trench coats seen from behind walking toward a small Italian restaurant with a lit window, wet pavement, muted colors, 35mm film look",
+   "tags": [
+    "hinweis",
+    "1991"
+   ],
+   "rostos": "nenhum visível (de costas/longe)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_kerzen_hauswand_veo",
+   "arquivo": "fz_nb_kerzen_hauswand_veo.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Veo 3.1 Lite (imagem Nano Banana como 1º frame)",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "descricao": "Candles and white flowers placed against the stone wall of a house in a southern Italian village at night, small memorial, quiet, no people",
+   "tags": [
+    "kerzen",
+    "hauswand"
+   ],
+   "rostos": "nenhum visível (de costas/longe)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_ruhrgebiet_nacht_veo",
+   "arquivo": "fz_nb_ruhrgebiet_nacht_veo.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Veo 3.1 Lite (imagem Nano Banana como 1º frame)",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "descricao": "Aerial view of a German Ruhr area city at night, steel works and blast furnaces glowing, rivers and bridges, city lights, documentary photo",
+   "tags": [
+    "ruhrgebiet",
+    "nacht"
+   ],
+   "rostos": "nenhum visível (de costas/longe)",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "usado_em": [
+    "FZ DE06"
+   ]
   }
  ],
  "imagens": [
@@ -2494,9 +2602,7 @@
    ],
    "rostos": "pessoas de costas/desfocadas",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
-   "usado_em": [
-    "FZ DE06"
-   ]
+   "usado_em": []
   },
   {
    "id": "fz_nb_taeter_gehen",
@@ -2578,9 +2684,7 @@
    ],
    "rostos": "pessoas de costas/desfocadas",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
-   "usado_em": [
-    "FZ DE06"
-   ]
+   "usado_em": []
   },
   {
    "id": "fz_nb_bergdorf_kalabrien",
@@ -2599,9 +2703,7 @@
    ],
    "rostos": "pessoas de costas/desfocadas",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
-   "usado_em": [
-    "FZ DE06"
-   ]
+   "usado_em": []
   },
   {
    "id": "fz_nb_versteck_1973",
@@ -2768,9 +2870,7 @@
    ],
    "rostos": "pessoas de costas/desfocadas",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
-   "usado_em": [
-    "FZ DE06"
-   ]
+   "usado_em": []
   },
   {
    "id": "fz_nb_pizzeria_nrw",
@@ -2810,9 +2910,7 @@
    ],
    "rostos": "pessoas de costas/desfocadas",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
-   "usado_em": [
-    "FZ DE06"
-   ]
+   "usado_em": []
   },
   {
    "id": "fz_nb_bergstrasse",
@@ -2956,9 +3054,7 @@
    ],
    "rostos": "rostos parciais gerados, sem identidade",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
-   "usado_em": [
-    "FZ DE06"
-   ]
+   "usado_em": []
   },
   {
    "id": "fz_nb_ausweis_tisch",
@@ -3059,9 +3155,7 @@
    ],
    "rostos": "pessoas de costas/desfocadas",
    "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
-   "usado_em": [
-    "FZ DE06"
-   ]
+   "usado_em": []
   },
   {
    "id": "fz_nb_arbeitsgruppe",
@@ -3291,6 +3385,509 @@
    "usado_em": [
     "FZ DE06"
    ]
+  },
+  {
+   "id": "fz_nb_akten_archiv_b",
+   "arquivo": "fz_nb_akten_archiv_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of a court ruling document with an official round stamp and a signature, text completely out of focus and unreadable, warm light",
+   "descricao": "Close-up of a court ruling document with an official round stamp and a signature, text com",
+   "tags": [
+    "akten",
+    "archiv",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [],
+   "obs": "ATENÇÃO: carimbo com brasão da Rússia — não usar em contexto alemão/italiano (reprovado auditoria FZ DE06)"
+  },
+  {
+   "id": "fz_nb_akten_dunkel_b",
+   "arquivo": "fz_nb_akten_dunkel_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of a desk lamp lighting a closed thick file folder and reading glasses in a dark German government office at night",
+   "descricao": "Close-up of a desk lamp lighting a closed thick file folder and reading glasses in a dark ",
+   "tags": [
+    "akten",
+    "dunkel",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": []
+  },
+  {
+   "id": "fz_nb_akte_uebergabe_b",
+   "arquivo": "fz_nb_akte_uebergabe_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "A stack of thick case files tied with ribbon on a German office desk, a coffee cup, labels blurred and unreadable, daylight",
+   "descricao": "A stack of thick case files tied with ribbon on a German office desk, a coffee cup, labels",
+   "tags": [
+    "akte",
+    "uebergabe",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_arbeitsgruppe_b",
+   "arquivo": "fz_nb_arbeitsgruppe_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of two men's hands shaking over a conference table with documents, small German and Italian table flags in the background, no faces",
+   "descricao": "Close-up of two men's hands shaking over a conference table with documents, small German a",
+   "tags": [
+    "arbeitsgruppe",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": []
+  },
+  {
+   "id": "fz_nb_auto_vor_haus_b",
+   "arquivo": "fz_nb_auto_vor_haus_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of an old wooden door and plaster wall of a village house in southern Italy with bullet holes, dusk light, no blood, no people",
+   "descricao": "Close-up of an old wooden door and plaster wall of a village house in southern Italy with ",
+   "tags": [
+    "auto",
+    "vor",
+    "haus",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_beerdigung_dorf_b",
+   "arquivo": "fz_nb_beerdigung_dorf_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Funeral wreaths and white flowers at the door of a small stone church in a southern Italian mountain village, mourners in black blurred in the background",
+   "descricao": "Funeral wreaths and white flowers at the door of a small stone church in a southern Italia",
+   "tags": [
+    "beerdigung",
+    "dorf",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_friedhof_tor_b",
+   "arquivo": "fz_nb_friedhof_tor_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "A wall of family tomb niches with candles and flowers in a small Calabrian cemetery, grey day, inscriptions blurred and unreadable",
+   "descricao": "A wall of family tomb niches with candles and flowers in a small Calabrian cemetery, grey ",
+   "tags": [
+    "friedhof",
+    "tor",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_gastro_tisch_b",
+   "arquivo": "fz_nb_gastro_tisch_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of an espresso cup, a half-empty wine glass and an ashtray on a restaurant table late at night, men's hands and dark sleeves out of focus, warm light",
+   "descricao": "Close-up of an espresso cup, a half-empty wine glass and an ashtray on a restaurant table ",
+   "tags": [
+    "gastro",
+    "tisch",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_geld_zaehlen_b",
+   "arquivo": "fz_nb_geld_zaehlen_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Sealed transparent evidence bags with seized euro banknotes stacked on a metal shelf in a police evidence room, cool light",
+   "descricao": "Sealed transparent evidence bags with seized euro banknotes stacked on a metal shelf in a ",
+   "tags": [
+    "geld",
+    "zaehlen",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": []
+  },
+  {
+   "id": "fz_nb_gerichtsflur_it_b",
+   "arquivo": "fz_nb_gerichtsflur_it_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Tall wooden doors of an Italian courtroom, a uniformed court guard seen from behind standing in a marble corridor, daylight",
+   "descricao": "Tall wooden doors of an Italian courtroom, a uniformed court guard seen from behind standi",
+   "tags": [
+    "gerichtsflur",
+    "it",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": []
+  },
+  {
+   "id": "fz_nb_gerichtssaal_de_b",
+   "arquivo": "fz_nb_gerichtssaal_de_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of a lawyer's black robe and stacked files on the defence table in a German courtroom, faces out of frame, daylight",
+   "descricao": "Close-up of a lawyer's black robe and stacked files on the defence table in a German court",
+   "tags": [
+    "gerichtssaal",
+    "de",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_hinweis_1991",
+   "arquivo": "fz_nb_hinweis_1991.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "1600x900",
+   "formato": "16:9",
+   "prompt": "Spring 1991, a quiet street in a German Ruhr area town at dusk, row of 1960s brick apartment buildings, parked late-1980s cars (Opel Kadett, VW Golf II, Mercedes W123), two plainclothes detectives in beige trench coats seen from behind walking toward a small Italian restaurant with a lit window, wet pavement, muted colors, 35mm film look",
+   "descricao": "Spring 1991, a quiet street in a German Ruhr area town at dusk, row of 1960s brick apartme",
+   "tags": [
+    "hinweis",
+    "1991"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": []
+  },
+  {
+   "id": "fz_nb_hinweis_1991_auto",
+   "arquivo": "fz_nb_hinweis_1991_auto.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "1600x900",
+   "formato": "16:9",
+   "prompt": "Same street from a parked late-1980s car interior at dusk, view through the windshield over the dashboard, a plainclothes officer seen from behind in the passenger seat holding a notebook, watching a lit restaurant window across the street, 35mm film look",
+   "descricao": "Same street from a parked late-1980s car interior at dusk, view through the windshield ove",
+   "tags": [
+    "hinweis",
+    "1991",
+    "auto"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": []
+  },
+  {
+   "id": "fz_nb_mutter_saal_b",
+   "arquivo": "fz_nb_mutter_saal_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of an older woman's hands holding a rosary in her lap on a wooden courtroom bench, black dress, no face",
+   "descricao": "Close-up of an older woman's hands holding a rosary in her lap on a wooden courtroom bench",
+   "tags": [
+    "mutter",
+    "saal",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_observation_1991_b",
+   "arquivo": "fz_nb_observation_1991_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Early 1990s: view through a car windscreen at night of a small restaurant entrance across the street, rain drops, film grain, sign unreadable",
+   "descricao": "Early 1990s: view through a car windscreen at night of a small restaurant entrance across ",
+   "tags": [
+    "observation",
+    "1991",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [],
+   "obs": "ATENÇÃO: rua com aspecto de Nova York (escadas de incêndio) — não usar como Alemanha (reprovado FZ DE06)"
+  },
+  {
+   "id": "fz_nb_pizzeria_nrw_b",
+   "arquivo": "fz_nb_pizzeria_nrw_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of the fire inside a wood-fired pizza oven in a small pizzeria, a cook seen from behind with a peel, warm light, night",
+   "descricao": "Close-up of the fire inside a wood-fired pizza oven in a small pizzeria, a cook seen from ",
+   "tags": [
+    "pizzeria",
+    "nrw",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": []
+  },
+  {
+   "id": "fz_nb_restaurant_tuer_2007",
+   "arquivo": "fz_nb_restaurant_tuer_2007.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "1600x900",
+   "formato": "16:9",
+   "prompt": "Warm summer night in August 2007 in a German city street: seen from across the street, a few men in short-sleeved shirts at the lit doorway of a small Italian restaurant, seen from behind, a dark mid-2000s VW Golf parked at the curb, old apartment facades",
+   "descricao": "Warm summer night in August 2007 in a German city street: seen from across the street, a f",
+   "tags": [
+    "restaurant",
+    "tuer",
+    "2007"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [],
+   "obs": "homens parecem ENTRAR no restaurante (não serve para \"saem\")"
+  },
+  {
+   "id": "fz_nb_schwelle_2007",
+   "arquivo": "fz_nb_schwelle_2007.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "1600x900",
+   "formato": "16:9",
+   "prompt": "Same warm summer night in 2007, close view at sidewalk level outside a small Italian restaurant: men's legs and shoes walking out over the doorstep onto the pavement, warm light, a dark hatchback parked nearby, no faces",
+   "descricao": "Same warm summer night in 2007, close view at sidewalk level outside a small Italian resta",
+   "tags": [
+    "schwelle",
+    "2007"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_taeter_gehen_b",
+   "arquivo": "fz_nb_taeter_gehen_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "An empty dark street in a German city at night, a single streetlamp, wet asphalt, distant faint blue light glow at the end of the street, silence",
+   "descricao": "An empty dark street in a German city at night, a single streetlamp, wet asphalt, distant ",
+   "tags": [
+    "taeter",
+    "gehen",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_telefonlisten2",
+   "arquivo": "fz_nb_telefonlisten2.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of printed telephone connection lists on an investigator's desk in 2007, numbers blurred and unreadable, highlighter marks, a CRT monitor in the background, dim office light",
+   "descricao": "Close-up of printed telephone connection lists on an investigator's desk in 2007, numbers ",
+   "tags": [
+    "telefonlisten2"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_telefonlisten_b",
+   "arquivo": "fz_nb_telefonlisten_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "An investigator's hand drawing connecting lines between pinned index cards and photos on a cork wall, 2007 office, cards and photos blurred and unreadable",
+   "descricao": "An investigator's hand drawing connecting lines between pinned index cards and photos on a",
+   "tags": [
+    "telefonlisten",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_versteck_1973_b",
+   "arquivo": "fz_nb_versteck_1973_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "1970s grainy photo: Italian carabinieri searching the rugged Aspromonte mountain slopes, small figures far away among rocks and bushes",
+   "descricao": "1970s grainy photo: Italian carabinieri searching the rugged Aspromonte mountain slopes, s",
+   "tags": [
+    "versteck",
+    "1973",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_weihnachtsessen_b",
+   "arquivo": "fz_nb_weihnachtsessen_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of a Christmas table in a simple Calabrian home, plates with pasta, bread, wine glasses, hands out of focus, warm window light",
+   "descricao": "Close-up of a Christmas table in a simple Calabrian home, plates with pasta, bread, wine g",
+   "tags": [
+    "weihnachtsessen",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "id": "fz_nb_weihnacht_dorf_b",
+   "arquivo": "fz_nb_weihnacht_dorf_b.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Nano Banana",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "Close-up of a small window of an old stone house at Christmas dusk in a southern Italian village, a small nativity scene and a candle behind the glass",
+   "descricao": "Close-up of a small window of an old stone house at Christmas dusk in a southern Italian v",
+   "tags": [
+    "weihnacht",
+    "dorf",
+    "b"
+   ],
+   "rostos": "pessoas de costas/sem rosto identificável",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI)",
+   "usado_em": []
   }
  ]
 }
