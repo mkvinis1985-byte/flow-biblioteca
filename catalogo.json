@@ -2619,7 +2619,8 @@
    ],
    "rostos": "perfil do rosto visível após ~2,5 s (cortar)",
    "usado_em": [
-    "AM EP38"
+    "AM EP38",
+    "AM EP38 Short S2"
    ],
    "conta": "mkvinis1985",
    "data": "2026-12-10"
@@ -2649,7 +2650,8 @@
    ],
    "rostos": "nenhum (silhueta mascarada)",
    "usado_em": [
-    "AM EP38"
+    "AM EP38",
+    "AM EP38 Short S2"
    ],
    "conta": "mkvinis1985",
    "data": "2026-12-10"
@@ -3449,6 +3451,107 @@
    ],
    "conta": "02mkvinisads (Nina)",
    "data": "2026-12-10"
+  },
+  {
+   "canal_origem": "AM",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "720x1280",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "9:16",
+   "contexto": "US (Florida); crime/homicídio/investigação",
+   "usado_em": [
+    "AM EP38 Short S1 abertura"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-10",
+   "id": "am_ep38_s38a_biuro_v",
+   "arquivo": "am_ep38_s38a_biuro_v.mp4",
+   "descricao": "Vertical: escritório de advogado vazio de dia, cadeira de couro preta, persianas; na mesa de madeira carteira, dois telemóveis e papéis. Câmara lenta, quase estática (push-in suave). Sem pessoas, sem texto legível.",
+   "prompt": "(prompt não registado; descrição pelo resultado)",
+   "tags": [
+    "escritório",
+    "mesa",
+    "carteira",
+    "telefone",
+    "desaparecimento",
+    "vertical",
+    "short"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "canal_origem": "AM",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "720x1280",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "9:16",
+   "contexto": "US (Florida); crime/homicídio/investigação",
+   "usado_em": [
+    "AM EP38 Short S2 abertura"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-10",
+   "id": "am_ep38_s38b_drzwi_v",
+   "arquivo": "am_ep38_s38b_drzwi_v.mp4",
+   "descricao": "Vertical: corredor escuro de prédio de escritórios, luz fluorescente fria; porta metálica de armário elétrico abre-se em primeiro plano. Placa EXIT vermelha pequena ao fundo (texto de IA: desfocar se legível).",
+   "prompt": "(prompt não registado; descrição pelo resultado)",
+   "tags": [
+    "corredor",
+    "porta",
+    "armário",
+    "escritório",
+    "noite",
+    "suspense",
+    "vertical",
+    "short"
+   ],
+   "rostos": "nenhum",
+   "obs": "placa EXIT vermelha legível ao fundo — no Short s38b foi desfocada"
+  },
+  {
+   "canal_origem": "AM",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "720x1280",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "9:16",
+   "contexto": "US (Florida); crime/homicídio/investigação",
+   "usado_em": [
+    "AM EP38 Short S3 abertura"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-10",
+   "id": "am_ep38_s38c_torba_v",
+   "arquivo": "am_ep38_s38c_torba_v.mp4",
+   "descricao": "Vertical, noite, chuva: mãos com luvas pretas abrem saco preto no capô/bagageira diante de carro de polícia com giroflex; dentro maços de dólares, máscara de pano e soqueira dourada.",
+   "prompt": "(prompt não registado; descrição pelo resultado)",
+   "tags": [
+    "polícia",
+    "noite",
+    "saco",
+    "dinheiro",
+    "dólares",
+    "máscara",
+    "soqueira",
+    "prova",
+    "vertical",
+    "short"
+   ],
+   "rostos": "nenhum (só mãos; retratos minúsculos nas notas)"
   }
  ],
  "imagens": [
