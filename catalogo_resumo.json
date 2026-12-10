@@ -1,4 +1,4 @@
-{"v":1,"nota":"Gerado por scripts/biblioteca.py resumo. Nao editar a mao.","campos":["id","tipo","formato","cor","dur","tags","usado","aviso"],"legenda":{"tipo":"c=clipe i=imagem","cor":"cor | pb | ?","dur":"segundos (0 em imagem)","usado":"CANAL-EP; :S ou :S1 = Short; :ab = abertura","aviso":"! = NAO_USAR, ? = tem obs no catalogo"},"ultimos3":{"AM":["EP37","EP36","EP35"],"FZ":["DE06","DE05","DE04"]},"itens":[
+{"v":1,"nota":"Gerado por scripts/biblioteca.py resumo. Nao editar a mao.","campos":["id","tipo","formato","cor","dur","tags","usado","aviso"],"legenda":{"tipo":"c=clipe i=imagem","cor":"cor | pb | ?","dur":"segundos (0 em imagem)","usado":"CANAL-EP; :S ou :S1 = Short; :ab = abertura","aviso":"! = NAO_USAR, ? = tem obs no catalogo"},"ultimos3":{"AM":["EP38","EP37","EP36"],"FZ":["DE06","DE05","DE04"]},"itens":[
 ["am_przysiega","c","16:9","cor",10,"interior,noite,religião,juramento,sangue,vela","AM-EP33",""],
 ["am_droga","c","16:9","cor",10,"ônibus,noite,inverno,religião","AM-EP33",""],
 ["am_autobus","c","16:9","cor",10,"estrada,neve,noite,caminhada,inverno","AM-EP33",""],
@@ -96,6 +96,14 @@
 ["fz_nb_hinweis_1991_veo","c","16:9","cor",8,"hinweis,1991","FZ-DE06",""],
 ["fz_nb_kerzen_hauswand_veo","c","16:9","cor",8,"kerzen,hauswand","FZ-DE06",""],
 ["fz_nb_ruhrgebiet_nacht_veo","c","16:9","cor",8,"ruhrgebiet,nacht","FZ-DE06",""],
+["am_ep38_abertura_biuro","c","16:9","cor",8,"escritório,florida,manhã,vigilância,entrada,abertura","AM-EP38:ab",""],
+["am_ep38_wozek_parking","c","16:9","cor",8,"carrinho,estacionamento,pickup,florida,suspeito,vigilância","AM-EP38",""],
+["am_ep38_schowek","c","16:9","cor",8,"escritório,armário,emboscada,suspense,máscara","AM-EP38",""],
+["am_ep38_pickup_telefon","c","16:9","cor",8,"pickup,telefone,chamada,luvas,florida","AM-EP38",""],
+["am_ep38_tamiami_noc","c","16:9","cor",8,"estrada,noite,everglades,florida,carro,fuga","AM-EP38",""],
+["am_ep38_smieciarka","c","16:9","cor",8,"lixo,camião,contentor,florida,manhã","AM-EP38",""],
+["am_ep38_wysypisko","c","16:9","cor",8,"aterro,busca,polícia,investigação,florida,cão","AM-EP38",""],
+["am_ep38_sala_floryda","c","16:9","cor",8,"tribunal,julgamento,florida,eua,sala vazia","AM-EP38",""],
 ["fz_nb_gastro_tisch","i","16:9","cor",0,"gastro,tisch","FZ-DE06",""],
 ["fz_nb_dunkel_wartet","i","16:9","cor",0,"dunkel,wartet","",""],
 ["fz_nb_taeter_gehen","i","16:9","cor",0,"taeter,gehen","FZ-DE06",""],
