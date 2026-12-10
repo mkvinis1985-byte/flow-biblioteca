@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Biblioteca Flow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="painel.css">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-linha">
+    <h1>Biblioteca Flow</h1>
+    <p class="sub">Clipes e imagens de reconstrução partilhados por Fallzeichen e Akta Milczenia</p>
+  </div>
+  <div class="contadores" id="contadores" aria-live="polite"></div>
+</header>
+
+<section class="filtros" aria-label="Filtros">
+  <div class="busca-linha">
+    <input id="busca" type="search" placeholder="Buscar na descrição, prompt, tags ou id" autocomplete="off" aria-label="Buscar">
+    <button id="abre-filtros" type="button" aria-expanded="false" aria-controls="campos">Filtros</button>
+  </div>
+  <div class="campos" id="campos">
+    <label>Tipo<select id="f-tipo"></select></label>
+    <label>Canal de origem<select id="f-canal"></select></label>
+    <label>Tema<select id="f-tag"></select></label>
+    <label>Cor<select id="f-cor"></select></label>
+    <label>Formato<select id="f-formato"></select></label>
+    <label>Rótulo IA<select id="f-rotulo"></select></label>
+    <label>Modelo<select id="f-modelo"></select></label>
+    <label id="l-conta" hidden>Conta<select id="f-conta"></select></label>
+    <label>Data de entrada<select id="f-data"></select></label>
+    <label>Uso<select id="f-uso"></select></label>
+    <label>Ordem<select id="f-ordem"></select></label>
+    <button id="limpar" type="button">Limpar filtros</button>
+  </div>
+  <p class="resultado" id="resultado" aria-live="polite"></p>
+</section>
+
+<main id="grade" class="grade"></main>
+
+<dialog id="ficha" aria-label="Detalhes do item"></dialog>
+<div id="aviso-copia" class="aviso-copia" role="status" hidden></div>
+
+<script src="painel.js"></script>
+</body>
+</html>

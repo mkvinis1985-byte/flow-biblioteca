@@ -1,0 +1,67 @@
+name: painel
+# Único workflow do painel. Roda só quando:
+#  - catalogo.json muda no main, ou
+#  - o workflow "arquivar clipes" termina (ou seja, entrou um ramo entrada-* e os ficheiros já estão no Release).
+# Sem cron. Gera miniaturas só dos itens que ainda não têm, atualiza catalogo_resumo.json e
+# grava em /docs no main; o GitHub Pages (main, pasta /docs) publica sozinho a partir desse commit.
+on:
+  push:
+    branches: [main]
+    paths: [catalogo.json]
+  workflow_run:
+    workflows: ["arquivar clipes"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: painel
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Ver o que falta
+        id: falta
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          cat = json.load(open("catalogo.json", encoding="utf-8"))
+          try:
+              der = json.load(open("docs/derivados.json", encoding="utf-8")).get("itens", {})
+          except Exception:
+              der = {}
+          n = 0
+          for lista in ("clipes", "imagens"):
+              for it in cat.get(lista, []):
+                  d = der.get(it["id"], {})
+                  if not os.path.exists("docs/thumbs/%s.jpg" % it["id"]) or "cor" not in d or "data" not in d:
+                      n += 1
+          print("n=%d" % n)
+          PY
+      - name: Miniaturas novas
+        if: steps.falta.outputs.n != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          python3 scripts/miniaturas.py
+      - name: Resumo
+        run: python3 scripts/biblioteca.py resumo
+      - name: Gravar no main
+        run: |
+          git add docs catalogo_resumo.json
+          if git diff --cached --quiet; then echo "nada a gravar"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "painel: miniaturas e resumo atualizados"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

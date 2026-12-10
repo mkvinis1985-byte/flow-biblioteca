@@ -25,3 +25,8 @@ Nunca pôr vídeos no main nem noutros repositórios.
 
 ## Imagens (Nano Banana)
 Imagens geradas no Flow (Nano Banana, 16:9, 2720×1530) entram pelo mesmo caminho: ficheiros `<canal>_nb_<nome>.jpg` em `entrada/` num ramo `entrada-*`; o workflow anexa-os ao Release do mês. No `catalogo.json` ficam na lista `imagens` (id, arquivo, release, canal_origem, gerador, res, prompt, descricao, tags, rostos, rotulo_obrigatorio, usado_em). Uso: sempre com rótulo „REKONSTRUKTION (KI)“ / „REKONSTRUKCJA (AI)“; nunca como foto de pessoa real do caso.
+
+## Painel e ferramentas
+- Painel (miniaturas, filtros, onde cada item foi usado): https://mkvinis1985-byte.github.io/flow-biblioteca/
+- Canais: usar `scripts/biblioteca.py` e `catalogo_resumo.json` em vez de ler o catálogo inteiro. Ver `README_CANAIS.md`.
+- O workflow `painel` gera miniaturas (`docs/thumbs`), `docs/derivados.json` e `catalogo_resumo.json` quando o `catalogo.json` muda ou depois de um ramo `entrada-*`.
