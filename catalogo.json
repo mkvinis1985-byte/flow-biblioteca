@@ -3552,6 +3552,103 @@
     "short"
    ],
    "rostos": "nenhum (só mãos; retratos minúsculos nas notas)"
+  },
+  {
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP40",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "720x1280",
+   "formato": "9:16",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Kraków); crime/tiroteio/investigação 2026 — Shorts",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP40 abertura"
+   ],
+   "conta": "02mkvinisads (Nina)",
+   "data": "2026-12-10",
+   "id": "am_ep40_s40a_niebieskie_swiatlo_v",
+   "descricao": "Vertical: câmara rasante sobre calçada molhada numa viela medieval ao anoitecer, luz azul de emergência reflete nas poças e paredes, avanço rápido; sem pessoas nem veículos. Paredes com textura IA 'brilhante'. Trecho útil: 0–7,9.",
+   "prompt": "extreme low angle over wet medieval cobblestones at dusk, flashing blue emergency light reflections, camera glides forward fast; no people, no vehicles, no text, no plates",
+   "tags": [
+    "rua",
+    "calcada",
+    "noite",
+    "luz azul",
+    "policia",
+    "emergencia",
+    "cidade velha",
+    "vertical"
+   ],
+   "rostos": "nenhum",
+   "arquivo": "am_ep40_s40a_niebieskie_swiatlo_v.mp4"
+  },
+  {
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP40",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "720x1280",
+   "formato": "9:16",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Kraków); crime/tiroteio/investigação 2026 — Shorts",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP40 abertura"
+   ],
+   "conta": "02mkvinisads (Nina)",
+   "data": "2026-12-10",
+   "id": "am_ep40_s40b_pusta_sala_sadowa_v",
+   "descricao": "Vertical: sala de tribunal histórica vazia (bancada de madeira dos juízes, banco do arguido vazio, cadeiras), luz de inverno e pó; dolly lento até o banco vazio. Pequenos brasões no teto, sem texto. Trecho útil: 0–7,9.",
+   "prompt": "empty historic courtroom, wooden judges' bench, empty defendant dock, pale winter light and dust, slow dolly forward; no people, no text, no flags",
+   "tags": [
+    "tribunal",
+    "sala",
+    "vazio",
+    "julgamento",
+    "justica",
+    "vertical"
+   ],
+   "rostos": "nenhum",
+   "arquivo": "am_ep40_s40b_pusta_sala_sadowa_v.mp4"
+  },
+  {
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP40",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "720x1280",
+   "formato": "9:16",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Kraków); crime/tiroteio/investigação 2026 — Shorts",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP40 abertura"
+   ],
+   "conta": "02mkvinisads (Nina)",
+   "data": "2026-12-10",
+   "id": "am_ep40_s40c_marsz_znicze_v",
+   "descricao": "Vertical: pés e mãos de pessoas a caminhar devagar sobre calçada molhada à noite com lanternas/znicze vermelhos (marcha silenciosa). ATENÇÃO: criança com rosto IA nítido de frente no terço superior — usar SÓ com crop 551x980+85+300 (sem cabeças). Trecho útil: 0–7,9 com crop.",
+   "prompt": "low angle feet and hands carrying red grave-candle lanterns walking slowly on wet cobblestones at night, no faces",
+   "tags": [
+    "marcha",
+    "velas",
+    "znicze",
+    "luto",
+    "noite",
+    "calcada",
+    "multidao",
+    "vertical"
+   ],
+   "rostos": "SIM — criança de frente no topo; só com crop inferior",
+   "arquivo": "am_ep40_s40c_marsz_znicze_v.mp4"
   }
  ],
  "imagens": [
