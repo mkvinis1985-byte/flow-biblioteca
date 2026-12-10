@@ -2561,6 +2561,234 @@
    "usado_em": [
     "FZ DE06"
    ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "US (Florida); crime/homicídio/investigação/tribunal",
+   "id": "am_ep38_abertura_biuro",
+   "arquivo": "am_ep38_abertura_biuro.mp4",
+   "descricao": "Prédio de escritórios térreo bege num subúrbio da Florida, manhã; homem de camisola vermelha, só de costas, atravessa o parque e entra pela porta de vidro; ângulo de câmara de vigilância com push-in. Trecho útil 0–7,9 s; canto sup. esq. livre para relógio. ABERTURA EXCLUSIVA do AM EP38 — não reutilizar como abertura.",
+   "prompt": "Cinematic realistic early-morning shot outside a small single-storey beige office building in a Florida suburb, palm trees, flat parking lot with a few cars, soft warm 8:30 am sunlight and long shadows. High-angle security-camera-like framing that slowly pushes in toward the glass entrance door; a man in a red sweater, seen only from behind, walks from the parking lot and enters the building; the door closes behind him and stays closed. Keep the upper-left corner calm for an on-screen clock. Subtle surveillance-footage feel but cinematic quality, slightly desaturated, 16:9. No faces, no readable signs or text, no licence plates.",
+   "tags": [
+    "escritório",
+    "florida",
+    "manhã",
+    "vigilância",
+    "entrada",
+    "abertura"
+   ],
+   "rostos": "nenhum (de costas)",
+   "usado_em": [
+    "AM EP38 abertura"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "US (Florida); crime/homicídio/investigação/tribunal",
+   "id": "am_ep38_wozek_parking",
+   "arquivo": "am_ep38_wozek_parking.mp4",
+   "descricao": "Homem de camisa azul-clara e mochila, de luvas, puxa carrinho dobrável azul com objeto coberto por manta vermelha num parque de estacionamento ao sol; pickup cinzenta com a caixa aberta. DEFEITO: perfil do rosto aparece após ~2,5 s → usar só 0–2,5 s (capa: frame 0–1 s).",
+   "prompt": "Cinematic realistic shot from behind of a man in a light-blue shirt and a backpack, wearing gloves, pulling a heavy folding utility cart (blue fabric wagon) across a sunlit parking lot of a small Florida office building; on the cart lies a large object covered with a red blanket, its shape indistinct. The cart is heavy; he leans forward with effort. A grey full-size pickup truck waits nearby, tailgate open. Static high security-camera angle, then slow push-in. Leave the right third of the frame calm (thumbnail text). 16:9, desaturated documentary look. No face visible at any moment, no readable text, no licence plates, nothing graphic.",
+   "tags": [
+    "carrinho",
+    "estacionamento",
+    "pickup",
+    "florida",
+    "suspeito",
+    "vigilância"
+   ],
+   "rostos": "perfil do rosto visível após ~2,5 s (cortar)",
+   "usado_em": [
+    "AM EP38"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "US (Florida); crime/homicídio/investigação/tribunal",
+   "id": "am_ep38_schowek",
+   "arquivo": "am_ep38_schowek.mp4",
+   "descricao": "Corredor de escritório: mão abre porta metálica cinzenta de um armário elétrico escuro; lá dentro, figura imóvel de capuz e máscara (silhueta, sem rosto) a partir de ~2 s. Luz fluorescente fria, push-in tenso. Trecho útil 0–7,9 s.",
+   "prompt": "Cinematic realistic shot in a narrow office-building corridor in Florida: an office worker's hand opens a grey metal door to a dark electrical utility closet full of panels and cables; in the darkness inside stands a motionless figure wearing a dark face mask and hood, only a silhouette, face completely hidden. Cold fluorescent light from the corridor spills into the closet. Slow, tense push-in. 16:9. No readable text, no visible face, no logos.",
+   "tags": [
+    "escritório",
+    "armário",
+    "emboscada",
+    "suspense",
+    "máscara"
+   ],
+   "rostos": "nenhum (silhueta mascarada)",
+   "usado_em": [
+    "AM EP38"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "US (Florida); crime/homicídio/investigação/tribunal",
+   "id": "am_ep38_pickup_telefon",
+   "arquivo": "am_ep38_pickup_telefon.mp4",
+   "descricao": "Interior de pickup cinzenta estacionada ao sol: smartphone em alta-voz no tablier com cronómetro de chamada, mão enluvada no volante; prédio desfocado ao fundo. DEFEITO: logotipo RAM pequeno no volante → crop/blur leve recomendado.",
+   "prompt": "Cinematic realistic close-up inside the cab of a grey pickup truck parked in a sunny parking lot: a smartphone on speaker lies on the dashboard with a call timer running (digits blurred, unreadable), a gloved hand rests on the steering wheel. Through the windscreen, out of focus, a small office building. Quiet, still, tense. 16:9. No faces, no readable text on screen, no licence plates.",
+   "tags": [
+    "pickup",
+    "telefone",
+    "chamada",
+    "luvas",
+    "florida"
+   ],
+   "rostos": "nenhum (mão)",
+   "usado_em": [
+    "AM EP38"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "US (Florida); crime/homicídio/investigação/tribunal",
+   "id": "am_ep38_tamiami_noc",
+   "arquivo": "am_ep38_tamiami_noc.mp4",
+   "descricao": "Noite: estrada reta de duas faixas pelos Everglades (Tamiami Trail), pântano dos dois lados; sedan vermelho compacto afasta-se, luzes traseiras acesas; travelling aéreo por trás. Trecho útil 0–7,9 s.",
+   "prompt": "Cinematic realistic night shot of a long straight two-lane highway through the Florida Everglades, flat swamp and sawgrass on both sides, a single red compact sedan driving away from camera, tail lights glowing, empty road, a few insects in the headlights' glow. Slow aerial tracking from behind and above. 16:9. No readable licence plates, no road signs with readable text.",
+   "tags": [
+    "estrada",
+    "noite",
+    "everglades",
+    "florida",
+    "carro",
+    "fuga"
+   ],
+   "rostos": "nenhum",
+   "usado_em": [
+    "AM EP38"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "US (Florida); crime/homicídio/investigação/tribunal",
+   "id": "am_ep38_smieciarka",
+   "arquivo": "am_ep38_smieciarka.mp4",
+   "descricao": "Manhã cinzenta: camião do lixo levanta e esvazia contentor comercial verde à beira de estrada rural da Florida, palmeiras e pântano ao fundo. Trecho útil 0–7,9 s.",
+   "prompt": "Cinematic realistic early-morning shot of a garbage truck lifting and emptying a large green commercial dumpster beside a rural Florida highway, palm trees and swamp in the background, grey overcast light. Medium-wide shot, the truck's arms lift the dumpster, trash falls into the hopper. 16:9, documentary realism. No readable company names or text, no faces.",
+   "tags": [
+    "lixo",
+    "camião",
+    "contentor",
+    "florida",
+    "manhã"
+   ],
+   "rostos": "nenhum",
+   "usado_em": [
+    "AM EP38"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "US (Florida); crime/homicídio/investigação/tribunal",
+   "id": "am_ep38_wysypisko",
+   "arquivo": "am_ep38_wysypisko.mp4",
+   "descricao": "Aterro sanitário no sul da Florida, dia quente e enevoado: investigadores de polo escuro e luvas, de costas/longe, revolvem lixo com ancinhos; escavadora e cão de busca. DEFEITO: após ~3 s o clipe funde-se numa sala de tribunal → usar só 0–2,5 s.",
+   "prompt": "Cinematic realistic shot at a large landfill in South Florida on a hot hazy day: several police investigators in dark polo shirts and gloves, seen only from behind or far away, slowly sift through compacted trash with rakes; an excavator in the background; a search dog on a leash. Respectful and non-graphic: nothing found on screen, no remains. Slow tracking shot. 16:9. No faces, no readable text or insignia.",
+   "tags": [
+    "aterro",
+    "busca",
+    "polícia",
+    "investigação",
+    "florida",
+    "cão"
+   ],
+   "rostos": "nenhum (de costas/longe)",
+   "usado_em": [
+    "AM EP38"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP38",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "US",
+   "epoca": "anos 2020",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "US (Florida); crime/homicídio/investigação/tribunal",
+   "id": "am_ep38_sala_floryda",
+   "arquivo": "am_ep38_sala_floryda.mp4",
+   "descricao": "Sala de tribunal americana vazia na Florida, manhã, paredes de madeira, banco do juiz, bandeiras desfocadas; push-in até à mesa da defesa com uma pasta fechada. Trecho útil 0–7,9 s.",
+   "prompt": "Cinematic realistic empty American courtroom in Florida in the morning, wood-panelled walls, judge's bench with a high-backed chair, the US and Florida flags out of focus, cold daylight. Slow push-in toward the empty defendant's table with a single closed folder on it. 16:9, desaturated. No people's faces, no readable text or seals.",
+   "tags": [
+    "tribunal",
+    "julgamento",
+    "florida",
+    "eua",
+    "sala vazia"
+   ],
+   "rostos": "nenhum",
+   "usado_em": [
+    "AM EP38"
+   ]
   }
  ],
  "imagens": [
