@@ -2563,7 +2563,7 @@
    ]
   },
   {
-   "canal_origem": "AM (Akta Milczenia)",
+   "canal_origem": "AM",
    "ep_origem": "EP38",
    "gerador": "Google Flow · Veo 3.1 Lite",
    "dur": 8,
@@ -2589,10 +2589,12 @@
    "rostos": "nenhum (de costas)",
    "usado_em": [
     "AM EP38 abertura"
-   ]
+   ],
+   "conta": "mkvinis1985",
+   "data": "2026-12-10"
   },
   {
-   "canal_origem": "AM (Akta Milczenia)",
+   "canal_origem": "AM",
    "ep_origem": "EP38",
    "gerador": "Google Flow · Veo 3.1 Lite",
    "dur": 8,
@@ -2618,10 +2620,12 @@
    "rostos": "perfil do rosto visível após ~2,5 s (cortar)",
    "usado_em": [
     "AM EP38"
-   ]
+   ],
+   "conta": "mkvinis1985",
+   "data": "2026-12-10"
   },
   {
-   "canal_origem": "AM (Akta Milczenia)",
+   "canal_origem": "AM",
    "ep_origem": "EP38",
    "gerador": "Google Flow · Veo 3.1 Lite",
    "dur": 8,
@@ -2646,10 +2650,12 @@
    "rostos": "nenhum (silhueta mascarada)",
    "usado_em": [
     "AM EP38"
-   ]
+   ],
+   "conta": "mkvinis1985",
+   "data": "2026-12-10"
   },
   {
-   "canal_origem": "AM (Akta Milczenia)",
+   "canal_origem": "AM",
    "ep_origem": "EP38",
    "gerador": "Google Flow · Veo 3.1 Lite",
    "dur": 8,
@@ -2674,10 +2680,12 @@
    "rostos": "nenhum (mão)",
    "usado_em": [
     "AM EP38"
-   ]
+   ],
+   "conta": "mkvinis1985",
+   "data": "2026-12-10"
   },
   {
-   "canal_origem": "AM (Akta Milczenia)",
+   "canal_origem": "AM",
    "ep_origem": "EP38",
    "gerador": "Google Flow · Veo 3.1 Lite",
    "dur": 8,
@@ -2703,10 +2711,12 @@
    "rostos": "nenhum",
    "usado_em": [
     "AM EP38"
-   ]
+   ],
+   "conta": "mkvinis1985",
+   "data": "2026-12-10"
   },
   {
-   "canal_origem": "AM (Akta Milczenia)",
+   "canal_origem": "AM",
    "ep_origem": "EP38",
    "gerador": "Google Flow · Veo 3.1 Lite",
    "dur": 8,
@@ -2731,10 +2741,12 @@
    "rostos": "nenhum",
    "usado_em": [
     "AM EP38"
-   ]
+   ],
+   "conta": "marcosvinisads",
+   "data": "2026-12-10"
   },
   {
-   "canal_origem": "AM (Akta Milczenia)",
+   "canal_origem": "AM",
    "ep_origem": "EP38",
    "gerador": "Google Flow · Veo 3.1 Lite",
    "dur": 8,
@@ -2760,10 +2772,12 @@
    "rostos": "nenhum (de costas/longe)",
    "usado_em": [
     "AM EP38"
-   ]
+   ],
+   "conta": "marcosvinisads",
+   "data": "2026-12-10"
   },
   {
-   "canal_origem": "AM (Akta Milczenia)",
+   "canal_origem": "AM",
    "ep_origem": "EP38",
    "gerador": "Google Flow · Veo 3.1 Lite",
    "dur": 8,
@@ -2788,7 +2802,9 @@
    "rostos": "nenhum",
    "usado_em": [
     "AM EP38"
-   ]
+   ],
+   "conta": "marcosvinisads",
+   "data": "2026-12-10"
   },
   {
    "canal_origem": "FZ (Fallzeichen)",
