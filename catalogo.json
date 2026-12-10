@@ -2789,6 +2789,119 @@
    "usado_em": [
     "AM EP38"
    ]
+  },
+  {
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "contexto": "máfia/’Ndrangheta, Alemanha/Itália/NL 2007–2010",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "epoca": "anos 2000",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "id": "fz_de06_autos_strasse",
+   "arquivo": "fz_de06_autos_strasse.mp4",
+   "descricao": "Rua de paralelepípedos molhada à noite em cidade alemã (casas enxaimel, postes amarelos): hatchback escuro com faróis acesos e carrinha branca estacionados; câmera quase parada",
+   "tags": [
+    "noite",
+    "rua",
+    "carro",
+    "carrinha",
+    "cidade",
+    "paralelepipedo",
+    "alemanha"
+   ],
+   "rostos": "nenhum",
+   "pais": "DE",
+   "usado_em": [
+    "FZ DE06"
+   ]
+  },
+  {
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "contexto": "máfia/’Ndrangheta, Alemanha/Itália/NL 2007–2010",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "epoca": "anos 2000",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "id": "fz_de06_restaurant_silhouetten",
+   "arquivo": "fz_de06_restaurant_silhouetten.mp4",
+   "descricao": "Fim de tarde azul: grupo de homens em silhueta, de costas, saindo de restaurante iluminado (fachada de tijolo) para um carro escuro ao lado de carrinha branca",
+   "tags": [
+    "noite",
+    "restaurante",
+    "silhueta",
+    "grupo",
+    "carro",
+    "carrinha",
+    "mafia",
+    "cidade"
+   ],
+   "rostos": "nenhum visível (silhuetas de costas)",
+   "pais": "DE/IT",
+   "usado_em": [
+    "FZ DE06 abertura (provável v2 do flow_restaurant_ausgang, recortado; exclusivo — não reutilizar como abertura)"
+   ]
+  },
+  {
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "contexto": "máfia/’Ndrangheta, Alemanha/Itália/NL 2007–2010",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "epoca": "anos 2000",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "id": "fz_de06_restaurant_ausgang",
+   "arquivo": "fz_de06_restaurant_ausgang.mp4",
+   "descricao": "Fim de tarde: grupo de jovens sai de restaurante com letreiro „ITALIEN“ e se junta junto a hatchback escuro e carrinha branca",
+   "tags": [
+    "restaurante",
+    "grupo",
+    "carro",
+    "carrinha",
+    "mafia",
+    "cidade"
+   ],
+   "rostos": "rostos frontais KI visíveis",
+   "pais": "DE/IT",
+   "usado_em": [],
+   "NAO_USAR": "Versão v1 rejeitada na auditoria do DE06: rostos frontais KI (pareciam as vítimas) + letreiro e matrícula. Não usar; se preciso, só plano muito curto e distante."
+  },
+  {
+   "canal_origem": "FZ (Fallzeichen)",
+   "ep_origem": "DE06",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "contexto": "máfia/’Ndrangheta, Alemanha/Itália/NL 2007–2010",
+   "rotulo_obrigatorio": "REKONSTRUKTION (KI) / RECONSTRUCTION — AI",
+   "epoca": "anos 2000",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "id": "fz_de06_diemen_zivil",
+   "arquivo": "fz_de06_diemen_zivil.mp4",
+   "descricao": "Noite: três policiais à paisana, de costas, caminham entre carros estacionados até a porta envidraçada iluminada de um prédio de tijolos e entram (prisão em Diemen/NL)",
+   "tags": [
+    "noite",
+    "policia",
+    "prisao",
+    "predio",
+    "costas",
+    "holanda"
+   ],
+   "rostos": "nenhum visível (de costas)",
+   "pais": "NL",
+   "usado_em": [],
+   "NAO_USAR": "Letreiro „POLICE/POLITIE“ legível nas costas e nos carros; desfoque não acompanha (auditoria DE06). Só plano muito curto e escuro, ou não usar."
   }
  ],
  "imagens": [
