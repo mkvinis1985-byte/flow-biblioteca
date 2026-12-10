@@ -2144,6 +2144,315 @@
    "usado_em": [
     "AM EP37 C806"
    ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_warszawa_bloki_noc_zima",
+   "arquivo": "am_warszawa_bloki_noc_zima.mp4",
+   "descricao": "Vista aérea de avenida de Varsóvia com blocos e elétricos à noite, neve (bordas com moldura de filme)",
+   "tags": [
+    "cidade",
+    "noite",
+    "neve",
+    "blocos",
+    "Varsóvia"
+   ],
+   "rostos": "nenhum rosto",
+   "usado_em": [
+    "AM EP37 A02"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_znicze_snieg",
+   "arquivo": "am_znicze_snieg.mp4",
+   "descricao": "Velas de cemitério (znicze) vermelhas a arder na neve junto a um muro",
+   "tags": [
+    "luto",
+    "velas",
+    "neve",
+    "memorial"
+   ],
+   "rostos": "nenhum rosto",
+   "usado_em": [
+    "AM EP37 C1105"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_blokada_drogi_noc",
+   "arquivo": "am_blokada_drogi_noc.mp4",
+   "descricao": "Dois sedans bloqueiam estrada rural à noite, homens à paisana de costas (usar 0–4 s: matrículas)",
+   "tags": [
+    "estrada",
+    "noite",
+    "emboscada",
+    "polícia"
+   ],
+   "rostos": "de costas",
+   "usado_em": [
+    "AM EP37 C108"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_laboratorium_las_zmierzch",
+   "arquivo": "am_laboratorium_las_zmierzch.mp4",
+   "descricao": "Barracão isolado na orla do pinhal ao entardecer; frascos de laboratório na janela",
+   "tags": [
+    "laboratório",
+    "droga",
+    "floresta",
+    "entardecer"
+   ],
+   "rostos": "nenhum rosto",
+   "usado_em": [
+    "AM EP37 C202"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_pieczec_dokument_maszyna",
+   "arquivo": "am_pieczec_dokument_maszyna.mp4",
+   "descricao": "Mão carimba documento oficial ao lado de máquina de escrever",
+   "tags": [
+    "documento",
+    "carimbo",
+    "escritório",
+    "lei"
+   ],
+   "rostos": "mão",
+   "usado_em": [
+    "AM EP37 C305"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_sad_korytarz_wozek_akt",
+   "arquivo": "am_sad_korytarz_wozek_akt.mp4",
+   "descricao": "Funcionário de costas empurra carrinho com processos num corredor antigo de tribunal",
+   "tags": [
+    "tribunal",
+    "processos",
+    "corredor"
+   ],
+   "rostos": "de costas",
+   "usado_em": [
+    "AM EP37 C802"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_archiwum_regaly_akt",
+   "arquivo": "am_archiwum_regaly_akt.mp4",
+   "descricao": "Arquivo com estantes metálicas cheias de pastas de processos (bordas com números)",
+   "tags": [
+    "arquivo",
+    "processos",
+    "pastas"
+   ],
+   "rostos": "nenhum rosto",
+   "usado_em": [
+    "AM EP37 C805"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_wyjscie_z_wiezienia_zima",
+   "arquivo": "am_wyjscie_z_wiezienia_zima.mp4",
+   "descricao": "Portão de prisão abre ao amanhecer de inverno; homem com saco sai de costas",
+   "tags": [
+    "prisão",
+    "libertação",
+    "inverno",
+    "portão"
+   ],
+   "rostos": "de costas",
+   "usado_em": [
+    "AM EP37 C1002"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_nalot_dom_swit",
+   "arquivo": "am_nalot_dom_swit.mp4",
+   "descricao": "Rusga policial a moradia ao amanhecer, agentes encapuzados de costas (carrinha diz POLICE em inglês — usar só 4–8 s)",
+   "tags": [
+    "polícia",
+    "rusga",
+    "amanhecer",
+    "detenção"
+   ],
+   "rostos": "encapuzados, de costas",
+   "usado_em": [
+    "AM EP37 C1003"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_wywiad_magnetofon",
+   "arquivo": "am_wywiad_magnetofon.mp4",
+   "descricao": "Gravador de cassetes e microfone numa mesa, fumo, homem em silhueta (usar 0–3,6 s)",
+   "tags": [
+    "entrevista",
+    "gravador",
+    "jornalismo"
+   ],
+   "rostos": "silhueta; perfil escuro no fim",
+   "usado_em": [
+    "AM EP37 C1007B"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_drukarnia_gazet",
+   "arquivo": "am_drukarnia_gazet.mp4",
+   "descricao": "Rotativa de jornais a imprimir à noite, papel em movimento",
+   "tags": [
+    "imprensa",
+    "jornal",
+    "gráfica"
+   ],
+   "rostos": "operário desfocado ao fundo",
+   "usado_em": [
+    "AM EP37 C903"
+   ]
+  },
+  {
+   "canal_origem": "AM (Akta Milczenia)",
+   "ep_origem": "EP37",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / RECONSTRUCTION — AI",
+   "pais": "PL",
+   "epoca": "anos 1990–2010",
+   "release": "clipes-2026-12",
+   "formato": "16:9",
+   "contexto": "PL; máfia/crime organizado/justiça",
+   "id": "am_sedzia_podpis_wyroku",
+   "arquivo": "am_sedzia_podpis_wyroku.mp4",
+   "descricao": "Mão de juiz com toga e corrente dourada assina sentença com caneta",
+   "tags": [
+    "tribunal",
+    "juiz",
+    "sentença",
+    "assinatura"
+   ],
+   "rostos": "mão",
+   "usado_em": [
+    "AM EP37 C708"
+   ]
   }
  ]
 }
