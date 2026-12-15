@@ -5453,6 +5453,91 @@
     "velas"
    ],
    "rostos": "nenhum (costas)"
+  },
+  {
+   "id": "am_r1216_zeby",
+   "arquivo": "am_r1216_zeby.mp4",
+   "descricao": "VERTICAL: laboratório de odontologia forense anos 90, mãos de luva viram molde de gesso dentário sob candeeiro verde, paquímetro e lupa",
+   "tags": [
+    "laboratório",
+    "perícia",
+    "dentes",
+    "anos 90",
+    "abertura"
+   ],
+   "contexto": "caso Komenda (Miłoszyce) — exclusivo",
+   "rostos": "sem rostos (só mãos)",
+   "usado_em": [
+    "AM R20261216 Short S1 abertura"
+   ],
+   "epoca": "anos 90",
+   "flow_titulo": "Hands examining dental cast",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "R20261216",
+   "gerador": "Google Flow (Veo 3.1 Lite)",
+   "conta": "02mkvinisads",
+   "dur": 8,
+   "res": "720x1280",
+   "formato": "9:16",
+   "rotulo_obrigatorio": "sim (rekonstrukcja)",
+   "pais": "Polónia"
+  },
+  {
+   "id": "am_r1216_wies",
+   "arquivo": "am_r1216_wies.mp4",
+   "descricao": "VERTICAL: noite de passagem de ano 1996, estrada de terra gelada numa aldeia da Baixa Silésia, salão com luzes de festa ao fundo, fogos ao longe",
+   "tags": [
+    "aldeia",
+    "noite",
+    "inverno",
+    "anos 90",
+    "festa"
+   ],
+   "contexto": "caso Komenda (Miłoszyce) — exclusivo",
+   "rostos": "sem pessoas próximas",
+   "usado_em": [
+    "AM R20261216 Short S1"
+   ],
+   "epoca": "1996",
+   "flow_titulo": "Walking on winter village road",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "R20261216",
+   "gerador": "Google Flow (Veo 3.1 Lite)",
+   "conta": "02mkvinisads",
+   "dur": 8,
+   "res": "720x1280",
+   "formato": "9:16",
+   "rotulo_obrigatorio": "sim (rekonstrukcja)",
+   "pais": "Polónia"
+  },
+  {
+   "id": "am_r1216_sad",
+   "arquivo": "am_r1216_sad.mp4",
+   "descricao": "VERTICAL: tribunal polaco anos 2000, perito de fato cinzento de costas no púlpito das testemunhas, janelas altas",
+   "tags": [
+    "tribunal",
+    "perito",
+    "anos 2000"
+   ],
+   "contexto": "caso Komenda — exclusivo",
+   "rostos": "só de costas",
+   "usado_em": [
+    "AM R20261216 Short S1"
+   ],
+   "epoca": "anos 2000",
+   "flow_titulo": "Expert standing at witness lectern",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "R20261216",
+   "gerador": "Google Flow (Veo 3.1 Lite)",
+   "conta": "02mkvinisads",
+   "dur": 8,
+   "res": "720x1280",
+   "formato": "9:16",
+   "rotulo_obrigatorio": "sim (rekonstrukcja)",
+   "pais": "Polónia"
   }
  ],
  "imagens": [
