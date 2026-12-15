@@ -881,7 +881,9 @@
    "contexto": "genérico, atmosfera",
    "rostos": "sem rostos",
    "rotulo_obrigatorio": "só se puder passar por real",
-   "usado_em": [],
+   "usado_em": [
+    "AM EP42"
+   ],
    "epoca": "intemporal",
    "pais": "geral"
   },
@@ -4308,7 +4310,8 @@
    "contexto": "PL (Połaniec, świętokrzyskie); zbrodnia połaniecka 1977 — autocarro San/Autosan, inverno, aldeia, tribunal PRL",
    "rotulo_obrigatorio": "ilustracja AI",
    "usado_em": [
-    "AM PIL01"
+    "AM PIL01",
+    "AM EP42"
    ],
    "conta": "mkvinis1985 (grátis)",
    "data": "2026-12-14",
