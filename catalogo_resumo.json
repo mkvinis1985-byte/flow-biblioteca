@@ -1,4 +1,4 @@
-{"v":1,"nota":"Gerado por scripts/biblioteca.py resumo. Nao editar a mao.","campos":["id","tipo","formato","cor","dur","tags","usado","aviso"],"legenda":{"tipo":"c=clipe i=imagem","cor":"cor | pb | ?","dur":"segundos (0 em imagem)","usado":"CANAL-EP; :S ou :S1 = Short; :ab = abertura","aviso":"! = NAO_USAR, ? = tem obs no catalogo"},"ultimos3":{"AM":["EP42","EP40","EP38"],"FZ":["DE07","DE06","DE05"]},"itens":[
+{"v":1,"nota":"Gerado por scripts/biblioteca.py resumo. Nao editar a mao.","campos":["id","tipo","formato","cor","dur","tags","usado","aviso"],"legenda":{"tipo":"c=clipe i=imagem","cor":"cor | pb | ?","dur":"segundos (0 em imagem)","usado":"CANAL-EP; :S ou :S1 = Short; :ab = abertura","aviso":"! = NAO_USAR, ? = tem obs no catalogo"},"ultimos3":{"AM":["R20261216","EP42","EP40"],"FZ":["DE07","DE06","DE05"]},"itens":[
 ["am_przysiega","c","16:9","cor",10,"interior,noite,religião,juramento,sangue,vela","AM-EP33 AM-PIL01",""],
 ["am_droga","c","16:9","cor",10,"ônibus,noite,inverno,religião","AM-EP33 AM-PIL01",""],
 ["am_autobus","c","16:9","cor",10,"estrada,neve,noite,caminhada,inverno","AM-EP33 AM-PIL01",""],
@@ -188,6 +188,9 @@
 ["am_pil01_droga_zrebin_dzis","c","16:9","cor",8.0,"estrada,droga,amanhecer,geada,drone,choupos,aldeia,hoje","AM-PIL01",""],
 ["am_pil01_autosan_powrot_kosciol","c","16:9","cor",8.0,"autosan,autocarro,igreja,noite,neve,natal,prl","AM-PIL01",""],
 ["am_pil01_pasterka_wnetrze","c","16:9","cor",8.0,"pasterka,missa,igreja,natal,fieis,costas,velas","AM-PIL01",""],
+["am_r1216_zeby","c","9:16","cor",8,"laboratório,perícia,dentes,anos 90,abertura","AM-R20261216:S1:ab",""],
+["am_r1216_wies","c","9:16","cor",8,"aldeia,noite,inverno,anos 90,festa","AM-R20261216:S1",""],
+["am_r1216_sad","c","9:16","cor",8,"tribunal,perito,anos 2000","AM-R20261216:S1",""],
 ["fz_nb_gastro_tisch","i","16:9","cor",0,"gastro,tisch","FZ-DE06",""],
 ["fz_nb_dunkel_wartet","i","16:9","cor",0,"dunkel,wartet","",""],
 ["fz_nb_taeter_gehen","i","16:9","cor",0,"taeter,gehen","FZ-DE06",""],
