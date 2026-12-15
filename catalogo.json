@@ -4314,8 +4314,7 @@
    "contexto": "PL (Połaniec, świętokrzyskie); zbrodnia połaniecka 1977 — autocarro San/Autosan, inverno, aldeia, tribunal PRL",
    "rotulo_obrigatorio": "ilustracja AI",
    "usado_em": [
-    "AM PIL01",
-    "AM EP42"
+    "AM PIL01"
    ],
    "conta": "mkvinis1985 (grátis)",
    "data": "2026-12-14",
@@ -5538,6 +5537,391 @@
    "formato": "9:16",
    "rotulo_obrigatorio": "sim (rekonstrukcja)",
    "pais": "Polónia"
+  },
+  {
+   "id": "am_ep42_abertura_przejazd_noc",
+   "arquivo": "am_ep42_abertura_przejazd_noc.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Przejazd niestrzeżony nocą (Kaszuby, styczeń), samochód na torach, światła szynobusu w oddali; bez zderzenia | QC 15/12: aprovado; placa do cruzamento com pseudo-texto (ST ANDREVID'S) -> desfocar a placa; vapor iluminado parece fogo - não descrever como incêndio",
+   "prompt": "Night, January, rural Kashubia (northern Poland). An unguarded single-track railway level crossing between snowy fields and a dark pine forest; a red-and-white St Andrew's cross sign without text, no barriers. A small dark hatchback stands motionless across the rails, lights off, nobody visible. Far away, the headlights of a modern two-car diesel regional train appear around a curve and slowly grow brighter. Slow dolly-in at ground level, frost on the rail heads, breath-like mist, cold blue moonlight. Cinematic, realistic, no people, no text, no license plates, no collision shown.",
+   "tags": [
+    "przejazd",
+    "tory",
+    "szynobus",
+    "noc",
+    "zima",
+    "kaszuby",
+    "samochod"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_szynobus_reflektory_noc",
+   "arquivo": "am_ep42_szynobus_reflektory_noc.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Szynobus nocą zimą przejeżdża obok kamery | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Low angle beside a single railway track at night in winter countryside of northern Poland. A modern white-and-grey two-car diesel multiple unit passes from left to right, lit windows, empty interior, snow dust swirling behind it. Camera static, shallow depth of field, cold tones. No visible logos, no destination text, no people.",
+   "tags": [
+    "szynobus",
+    "pociag",
+    "noc",
+    "zima",
+    "tory"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42 abertura"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_garaz_swiatlo_telefon",
+   "arquivo": "am_ep42_garaz_swiatlo_telefon.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Garaż nocą, zapalona żarówka, telefon na stole warsztatowym (alibi) | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Interior of a small private garage in a Polish village house at night: a single bare bulb is on, a workbench with tools, and a smartphone lying face-down on the bench, screen lighting up silently with an incoming notification glow. Slow push-in to the phone. Nobody present. Cold winter night visible through a small window. No readable screen text, no brands.",
+   "tags": [
+    "garaz",
+    "telefon",
+    "noc",
+    "wnetrze"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_kamera_zaslonieta",
+   "arquivo": "am_ep42_kamera_zaslonieta.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Kamera monitoringu zasłonięta materiałem, noc | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Night, exterior wall of a rural house: a small white security camera mounted under the eaves, its lens covered by a piece of dark cloth/tape that flutters slightly in the wind; frost on the wall, a faint street lamp. Static close-up then a slow tilt down to the empty dark yard. No people, no text.",
+   "tags": [
+    "kamera",
+    "monitoring",
+    "noc",
+    "dom"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_mlotek_dowod",
+   "arquivo": "am_ep42_mlotek_dowod.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Młotek w worku na dowody na metalowym stole | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Forensic evidence room: a plain carpenter's hammer lies inside a transparent sealed evidence bag on a grey metal table, with a blank numbered evidence marker card beside it (no readable text). Cold overhead light, slow lateral slide of the camera. No blood, no people, clean and clinical.",
+   "tags": [
+    "mlotek",
+    "dowod",
+    "laboratorium"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_listy_koperty",
+   "arquivo": "am_ep42_listy_koperty.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Koperty i listy na stole nocą, ręka bez twarzy | QC 15/12: chegou como Hand_sliding_white_envelope_away_195248d9.mp4 (confirmado na folha de contato); só mão - OK",
+   "prompt": "Close-up of several plain white envelopes and folded handwritten letters on a dark wooden kitchen table at night, lit by a single lamp; a hand in a dark sleeve (no face) slides one envelope away. Handwriting is blurred and unreadable. Moody, shallow focus.",
+   "tags": [
+    "listy",
+    "koperty",
+    "noc",
+    "stol"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_plebania_brama_garazu_zmierzch",
+   "arquivo": "am_ep42_plebania_brama_garazu_zmierzch.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Plebania z garażem o zmierzchu w lutym, brama uchylona | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "February dusk in a small Polish town: a modest two-storey parish house (plebania) with a church blurred far in the background, a detached garage with its door half open and darkness inside; wet pavement, patches of old snow, a street lamp flickers on. Slow push toward the open garage. No people, no text, no crosses with inscriptions.",
+   "tags": [
+    "plebania",
+    "garaz",
+    "zmierzch",
+    "zima",
+    "miasteczko"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_reflektory_wjazd_garaz",
+   "arquivo": "am_ep42_reflektory_wjazd_garaz.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Reflektory samochodu wjeżdżającego do garażu plebanii | QC 15/12: brilho verde sob o para-choques em 1,5–3,5 s e 6–8 s -> dessaturar (hue s=0.35) ou cortar",
+   "prompt": "Evening, February, the headlights of an ordinary compact car turn into a narrow driveway and roll slowly into an open garage of a parish house; camera inside the dark garage looking out, headlights flood the frame. Driver not visible. No license plates readable, no text.",
+   "tags": [
+    "garaz",
+    "samochod",
+    "reflektory",
+    "wieczor"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_kominiarka_plot_noc",
+   "arquivo": "am_ep42_kominiarka_plot_noc.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Mężczyzna w kominiarce przeskakuje płot nocą, tylko z tyłu, niebieskie światła | QC 15/12: rosto tapado (kominiarka), viatura sem marcas legíveis - OK",
+   "prompt": "Night, behind a parish house in a small Polish town: a man in a black balaclava, seen only from behind and far away, climbs over a low metal fence and runs toward a parked car; blue police lights sweep across the wall. Handheld, shaky, motion blur, face never visible. No weapons, no text.",
+   "tags": [
+    "kominiarka",
+    "plot",
+    "noc",
+    "policja",
+    "ucieczka"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_kluczyk_stacyjka",
+   "arquivo": "am_ep42_kluczyk_stacyjka.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Ręka w rękawiczce wyjmuje kluczyk ze stacyjki, niebieskie światło | QC 15/12: só mãos com luvas - OK",
+   "prompt": "Extreme close-up at night: a gloved hand of a police officer (dark navy uniform sleeve, no insignia text) pulls a car key out of the ignition of an older compact car; blue light flickering on the dashboard. No faces, no readable text.",
+   "tags": [
+    "kluczyk",
+    "samochod",
+    "policja",
+    "noc",
+    "detal"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_zestaw_dowody",
+   "arquivo": "am_ep42_zestaw_dowody.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Stół dowodów: kominiarka, opaski zaciskowe, sekator, taśma, replika pistoletu | QC 15/12: só 4,0–7,9 s (0–4 s os números dos marcadores mudam: 11/9)",
+   "prompt": "Police evidence table under a cold lamp: a black knitted balaclava, a bundle of black plastic zip ties, a pair of garden pruning shears (sekator) and a roll of grey duct tape, each next to a blank numbered evidence marker; a black toy-like pistol replica lies separately, clearly an object on the table. Slow overhead tracking shot. No blood, no people, no readable text.",
+   "tags": [
+    "dowody",
+    "kominiarka",
+    "sekator",
+    "opaski",
+    "tasma"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_sala_rozpraw_pl",
+   "arquivo": "am_ep42_sala_rozpraw_pl.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Pusta polska sala rozpraw z orłem, łańcuch sędziowski | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Empty modern Polish courtroom: light wood panelling, the white eagle emblem on the wall behind the judges' bench (no text), three empty high-backed chairs, a judge's chain with an eagle pendant resting on the bench, purple-trimmed black robes hung on a stand. Slow dolly forward, soft daylight from tall windows. No people, no text.",
+   "tags": [
+    "sad",
+    "sala rozpraw",
+    "orzel",
+    "tribunal"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_ep42_znicz_przejazd_swit",
+   "arquivo": "am_ep42_znicz_przejazd_swit.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Znicz na śniegu przy przejeździe o świcie | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Dawn in winter at a rural unguarded railway crossing in Kashubia: a single red grave candle (znicz) burns on the snow near the St Andrew's cross, empty tracks disappear into fog. Static, quiet, soft pastel light. No people, no text, no names.",
+   "tags": [
+    "znicz",
+    "przejazd",
+    "swit",
+    "zima",
+    "pamiec"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15"
   }
  ],
  "imagens": [
@@ -7446,6 +7830,509 @@
    ],
    "conta": "02mkvinisads (Nina, Pro)",
    "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_ep42_przejazd_zima_dzien",
+   "arquivo": "am_img_ep42_przejazd_zima_dzien.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C101/C106 | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Unguarded rural railway crossing in Kashubia in January, overcast day, thin snow, red-white St Andrew's cross, single track curving into pine forest, no barriers, no people, no text. Photorealistic.",
+   "tags": [
+    "przejazd",
+    "zima",
+    "dzien"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_sekcja_lampa",
+   "arquivo": "am_img_ep42_sekcja_lampa.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C102/C103 „Z sekcji zwłok” | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Abstract forensic pathology room: empty stainless steel table under a surgical lamp, instruments covered by a cloth, cold blue light. No body, no blood.",
+   "tags": [
+    "sekcja",
+    "lampa"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_prokuratura_akta",
+   "arquivo": "am_img_ep42_prokuratura_akta.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C103/C206 | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Stack of grey case files tied with string on a prosecutor's desk, Polish eagle stamp shape blurred, desk lamp, evening. No readable text.",
+   "tags": [
+    "prokuratura",
+    "akta"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_koperta_koleda",
+   "arquivo": "am_img_ep42_koperta_koleda.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C201 | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Several plain white offering envelopes on a wooden table in a parish office, a rosary beside them, warm lamp. No readable text, no money visible.",
+   "tags": [
+    "koperta",
+    "koleda"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_sklep_rozmowa",
+   "arquivo": "am_img_ep42_sklep_rozmowa.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C209 „usłyszał w sklepie rozmowę” | QC 15/12: 2 pessoas pequenas de costas, sem rosto - OK",
+   "prompt": "Interior of a small Polish grocery store in winter seen from the end of an aisle, two women in coats at the counter seen from behind, blurred, nothing identifiable.",
+   "tags": [
+    "sklep",
+    "rozmowa"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_drabina_kar",
+   "arquivo": "am_img_ep42_drabina_kar.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C304/C308 | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Dark minimal set: a staircase of five stone steps receding into shadow, side light, symbolic, no text (o texto „15 / 25 / 30 / dożywocie” entra no gráfico).",
+   "tags": [
+    "drabina",
+    "kar"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_sad_korytarz",
+   "arquivo": "am_img_ep42_sad_korytarz.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C302/C307 | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Corridor of a Polish appellate court, polished stone floor, tall doors, benches, empty, morning light. No text.",
+   "tags": [
+    "sad",
+    "korytarz"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_garaz_latarki",
+   "arquivo": "am_img_ep42_x_garaz_latarki.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C203 „W garażu policjanci znajdują” | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Open garage door of a parish house at night seen from the driveway, interior dimly lit by one bulb, two flashlight beams crossing the frame from outside, no people visible, no body, nothing on the floor.",
+   "tags": [
+    "garaz",
+    "latarki"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_znicze_mur",
+   "arquivo": "am_img_ep42_x_znicze_mur.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C207 „Trzeba poczekać” (żałoba) | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Several red and white Polish grave candles (znicze) burning on a low brick wall at dusk in winter, thin snow, shallow depth of field, no people.",
+   "tags": [
+    "znicze",
+    "mur"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_tasma_nozyczki",
+   "arquivo": "am_img_ep42_x_tasma_nozyczki.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C305 „I przypomina szczegół… nożyczki” | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Close-up of a pair of ordinary scissors and a roll of grey duct tape lying on a concrete garage floor, side light, nothing else, no blood.",
+   "tags": [
+    "tasma",
+    "nozyczki"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_akta_wyrok",
+   "arquivo": "am_img_ep42_x_akta_wyrok.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C305 „zatrzymajmy się przy wersjach” | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Thick court case files (akta) tied with string on a wooden table in a Polish courthouse archive, tabs blurred, warm desk lamp.",
+   "tags": [
+    "akta",
+    "wyrok"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_kodeks",
+   "arquivo": "am_img_ep42_x_kodeks.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C307 „jaką przewiduje kodeks karny” | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "An open thick Polish law book (penal code) on a desk, pages blurred, a pencil and reading glasses, soft window light, no readable text.",
+   "tags": [
+    "kodeks"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_opaski_sekator",
+   "arquivo": "am_img_ep42_x_opaski_sekator.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C308 „Kominiarka, opaski, sekator” | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Evidence table: black balaclava, plastic cable ties and pruning shears each in transparent evidence bags with blank labels, overhead light. No gun.",
+   "tags": [
+    "opaski",
+    "sekator"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_areszt_korytarz",
+   "arquivo": "am_img_ep42_x_areszt_korytarz.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C310 „Sąd zaliczył… areszt” | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Long corridor of a Polish remand prison (areszt śledczy), grey cell doors with hatches, metal gate at the end, empty, cold light.",
+   "tags": [
+    "areszt",
+    "korytarz"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_tory_mgla",
+   "arquivo": "am_img_ep42_x_tory_mgla.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para P1 (respiro, fim do caso 1) | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Single railway track disappearing into morning fog between snowy fields in Kashubia, St Andrew's cross far away, no people.",
+   "tags": [
+    "tory",
+    "mgla"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_telefon_grozby",
+   "arquivo": "am_img_ep42_x_telefon_grozby.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C110 „wcześniej groził jej oraz jej rodzinie” | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "A smartphone lying face up on a kitchen table at night, screen glowing with a blurred unreadable message, cold light, no hands.",
+   "tags": [
+    "telefon",
+    "grozby"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_uzasadnienie",
+   "arquivo": "am_img_ep42_x_uzasadnienie.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C113 „pisemne uzasadnienie wyroku” | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "Stack of printed court judgment pages stapled together on a prosecutor's desk, text blurred, a stamp pad, evening lamp.",
+   "tags": [
+    "uzasadnienie"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
+  },
+  {
+   "id": "am_img_ep42_x_telefon_niebieska",
+   "arquivo": "am_img_ep42_x_telefon_niebieska.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "EP42",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2K",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 2020",
+   "contexto": "PL (Mezowo/Kaszuby 2024; Kłobuck 2025); zabójstwa, upozorowanie, sąd",
+   "descricao": "Imagem Nano Banana para C404 „Numery znajdziesz też w opisie” | QC 15/12: OK (sem rosto/texto legível)",
+   "prompt": "A hand holding an old smartphone about to make a call, warm home light, screen blurred, no face.",
+   "tags": [
+    "telefon",
+    "niebieska"
+   ],
+   "rostos": "sem rosto (pedido); conferido 15/12",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM EP42"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-15",
+   "src": "Google Flow (AI)"
   }
  ]
 }
