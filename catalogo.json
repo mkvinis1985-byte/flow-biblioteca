@@ -4781,6 +4781,678 @@
    ],
    "rostos": "nenhum",
    "obs": "Clipe inteiro útil COM crop 1196x673+42+24 (moldura de película com números); kapliczka/krzyż na beira."
+  },
+  {
+   "id": "am_pil01_wodka_san",
+   "arquivo": "am_pil01_wodka_san.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 6.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "marcos.baldasserini (Energy Vibes, Pro)",
+   "data": "2026-12-15",
+   "descricao": "interior de autocarro San à noite, garrafa de vodka e copos passados entre mãos; passageiros de costas com gorros de pele",
+   "prompt": "(projeto Flow 15/12) ver fonte Passengers_sharing_vodka_on_bus_95551b21.mp4",
+   "tags": [
+    "autocarro",
+    "san",
+    "vodka",
+    "interior",
+    "noite",
+    "passageiros",
+    "costas",
+    "prl"
+   ],
+   "rostos": "nenhum (só costas/mãos)"
+  },
+  {
+   "id": "am_pil01_san_autosan_kosciol",
+   "arquivo": "am_pil01_san_autosan_kosciol.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 2.2,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "marcos.baldasserini (Energy Vibes, Pro)",
+   "data": "2026-12-15",
+   "descricao": "San azul e Autosan creme parados junto a igreja neogótica de tijolo à noite, neve, vapor. Só 0–2,2 s; letreiros/matrículas borrados (delogo)",
+   "prompt": "(projeto Flow 15/12) ver fonte Buses_parked_near_church_snow_198df14a.mp4",
+   "tags": [
+    "autocarro",
+    "san",
+    "autosan",
+    "igreja",
+    "noite",
+    "neve",
+    "natal",
+    "prl"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_fiat125p_noc",
+   "arquivo": "am_pil01_fiat125p_noc.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 5.5,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "marcos.baldasserini (Energy Vibes, Pro)",
+   "data": "2026-12-15",
+   "descricao": "Fiat 125p vermelho a afastar-se numa estrada nevada à noite, luzes traseiras. Trecho 2,5–8 s (antes: matrícula com faixa UE, anacronismo)",
+   "prompt": "(projeto Flow 15/12) ver fonte Fiat_125p_driving_on_snow_c7a59178.mp4",
+   "tags": [
+    "fiat125p",
+    "carro",
+    "estrada",
+    "neve",
+    "noite",
+    "prl"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_klucz_kol_snieg",
+   "arquivo": "am_pil01_klucz_kol_snieg.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 2.2,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "marcos.baldasserini (Energy Vibes, Pro)",
+   "data": "2026-12-15",
+   "descricao": "chave de rodas em cruz caída na neve à beira da estrada, farol ao longe. Só 0–2,2 s (depois faíscas estranhas)",
+   "prompt": "(projeto Flow 15/12) ver fonte Wrench_lying_on_snow_7402bb5e.mp4",
+   "tags": [
+    "klucz",
+    "chave_de_rodas",
+    "arma",
+    "neve",
+    "estrada",
+    "noite",
+    "objeto"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_klucz_kol_stol",
+   "arquivo": "am_pil01_klucz_kol_stol.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "marcos.baldasserini (Energy Vibes, Pro)",
+   "data": "2026-12-15",
+   "descricao": "chave de rodas em L sobre papel cinzento numa mesa de laboratório, etiqueta de prova em branco, push-in",
+   "prompt": "(projeto Flow 15/12) ver fonte Steel_wheel_wrench_on_table_afb339d8.mp4",
+   "tags": [
+    "klucz",
+    "chave_de_rodas",
+    "arma",
+    "prova",
+    "laboratorio",
+    "objeto"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_zrebin_dom_zima",
+   "arquivo": "am_pil01_zrebin_dom_zima.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "casa rural de tijolo anos 70 no inverno ao entardecer, janela acesa, fumo da chaminé, cerca de madeira",
+   "prompt": "(projeto Flow 15/12) ver fonte Smoke_rising_from_chimney_8eb0378b.mp4",
+   "tags": [
+    "casa",
+    "aldeia",
+    "zrebin",
+    "inverno",
+    "neve",
+    "entardecer",
+    "prl"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_agrafka_palec",
+   "arquivo": "am_pil01_agrafka_palec.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "mãos picam o dedo com alfinete sobre folha de caderno no banco do autocarro, terço ao lado (sem sangue visível)",
+   "prompt": "(projeto Flow 15/12) ver fonte Fingertip_pricked_with_safety_pin_976c2213.mp4",
+   "tags": [
+    "agrafka",
+    "alfinete",
+    "dedo",
+    "maos",
+    "papel",
+    "rozaniec",
+    "terco",
+    "przysiega"
+   ],
+   "rostos": "nenhum (só mãos)"
+  },
+  {
+   "id": "am_pil01_kartka_odciski",
+   "arquivo": "am_pil01_kartka_odciski.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 3.1,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "folha de caderno com filas de impressões digitais castanhas sobre banco de napa do autocarro (pseudo-assinaturas). Só 0–3,1 s",
+   "prompt": "(projeto Flow 15/12) ver fonte Hands_reaching_toward_crucifix_bb9223b3.mp4",
+   "tags": [
+    "kartka",
+    "papel",
+    "impressoes",
+    "odciski",
+    "przysiega",
+    "autocarro"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_przysiega_krzyz",
+   "arquivo": "am_pil01_przysiega_krzyz.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "mão ergue crucifixo com terço no corredor do autocarro, mãos de luvas a jurar; passageiros de costas",
+   "prompt": "(projeto Flow 15/12) ver fonte Hands_reaching_for_crucifix_on_158a64d3.mp4",
+   "tags": [
+    "krzyz",
+    "crucifixo",
+    "rozaniec",
+    "terco",
+    "juramento",
+    "przysiega",
+    "maos",
+    "autocarro"
+   ],
+   "rostos": "nenhum (costas/mãos)"
+  },
+  {
+   "id": "am_pil01_maszyna_akta",
+   "arquivo": "am_pil01_maszyna_akta.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 3.1,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "mãos a escrever em máquina de escrever cinzenta anos 70, pilha de autos atados, carimbo. Só 0–3,1 s",
+   "prompt": "(projeto Flow 15/12) ver fonte Typing_on_old_office_typewriter_dbf582be.mp4",
+   "tags": [
+    "maquina_de_escrever",
+    "akta",
+    "autos",
+    "carimbo",
+    "prokuratura",
+    "maos",
+    "prl"
+   ],
+   "rostos": "nenhum (só mãos)"
+  },
+  {
+   "id": "am_pil01_wiezienie_korytarz_b",
+   "arquivo": "am_pil01_wiezienie_korytarz_b.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 4.7,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "corredor abobadado de prisão antiga com portas de cela (2.ª parte do clipe da máquina)",
+   "prompt": "(projeto Flow 15/12) ver fonte Typing_on_old_office_typewriter_dbf582be.mp4",
+   "tags": [
+    "prisao",
+    "wiezienie",
+    "korytarz",
+    "corredor",
+    "montelupich",
+    "celas"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_zms_krakow_lab",
+   "arquivo": "am_pil01_zms_krakow_lab.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "laboratório de medicina legal anos 70 vazio: microscópio, tabuleiro esmaltado, autos atados, armários com frascos",
+   "prompt": "(projeto Flow 15/12) ver fonte Empty_forensic_medicine_laborato…_ac95a23b.mp4",
+   "tags": [
+    "laboratorio",
+    "medicina_legal",
+    "zms",
+    "krakow",
+    "microscopio",
+    "akta",
+    "prl"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_ekshumacja_cmentarz",
+   "arquivo": "am_pil01_ekshumacja_cmentarz.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "cemitério de aldeia, neve a derreter, sepultura tapada com lona, pás; dois homens ao longe de costas (exumação sem corpos)",
+   "prompt": "(projeto Flow 15/12) ver fonte Workmen_at_village_cemetery_366785d1.mp4",
+   "tags": [
+    "cemiterio",
+    "cmentarz",
+    "ekshumacja",
+    "exumacao",
+    "primavera",
+    "neve",
+    "aldeia"
+   ],
+   "rostos": "nenhum (costas, ao longe)"
+  },
+  {
+   "id": "am_pil01_milicja_san_rowie",
+   "arquivo": "am_pil01_milicja_san_rowie.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 3.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "dois milicianos de capote cinza-azul de costas avançam para o San azul na neve, faróis acesos. Trecho 1,5–4,5 s; matrícula/letreiro borrados",
+   "prompt": "(projeto Flow 15/12) ver fonte Militiamen_examining_bus_in_snow_54f05bcb.mp4",
+   "tags": [
+    "milicja",
+    "milicianos",
+    "san",
+    "autocarro",
+    "neve",
+    "noite",
+    "prl"
+   ],
+   "rostos": "nenhum (costas)"
+  },
+  {
+   "id": "am_pil01_matka_okno",
+   "arquivo": "am_pil01_matka_okno.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 2.5,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "idosa de lenço de costas diante da janela com cortina de renda, estrada nevada lá fora. Só 0–2,5 s",
+   "prompt": "(projeto Flow 15/12) ver fonte Woman_looking_out_snowy_window_a094b475.mp4",
+   "tags": [
+    "matka",
+    "mae",
+    "idosa",
+    "janela",
+    "inverno",
+    "luto",
+    "costas"
+   ],
+   "rostos": "nenhum (costas)"
+  },
+  {
+   "id": "am_pil01_droga_zrebin_dzis_b",
+   "arquivo": "am_pil01_droga_zrebin_dzis_b.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 4.6,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "hoje",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "estrada rural com choupos ao amanhecer, geada, drone (2.ª parte do clipe da janela), hoje",
+   "prompt": "(projeto Flow 15/12) ver fonte Woman_looking_out_snowy_window_a094b475.mp4",
+   "tags": [
+    "estrada",
+    "droga",
+    "amanhecer",
+    "geada",
+    "drone",
+    "choupos",
+    "hoje"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_wiezienie_korytarz",
+   "arquivo": "am_pil01_wiezienie_korytarz.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "corredor de prisão abobadado com portas de cela e lâmpadas, travelling para a frente",
+   "prompt": "(projeto Flow 15/12) ver fonte Camera_moving_through_prison_cor…_10715a53.mp4",
+   "tags": [
+    "prisao",
+    "wiezienie",
+    "korytarz",
+    "corredor",
+    "montelupich",
+    "celas",
+    "anos80"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_latarka_snieg",
+   "arquivo": "am_pil01_latarka_snieg.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "feixe de lanterna sobre neve pisada e rastos de pneus à beira da estrada à noite, sem pessoas",
+   "prompt": "(projeto Flow 15/12) ver fonte Flashlight_beam_illuminates_snow…_38c85703.mp4",
+   "tags": [
+    "latarka",
+    "lanterna",
+    "neve",
+    "rastos",
+    "estrada",
+    "noite"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_droga_zrebin_dzis",
+   "arquivo": "am_pil01_droga_zrebin_dzis.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "hoje",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "drone sobre estrada estreita entre campos gelados e choupos ao amanhecer, aldeia ao fundo (hoje)",
+   "prompt": "(projeto Flow 15/12) ver fonte Drone_flying_over_country_road_01c27732.mp4",
+   "tags": [
+    "estrada",
+    "droga",
+    "amanhecer",
+    "geada",
+    "drone",
+    "choupos",
+    "aldeia",
+    "hoje"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_autosan_powrot_kosciol",
+   "arquivo": "am_pil01_autosan_powrot_kosciol.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "autocarro creme anos 70 chega e pára junto à igreja de tijolo à noite, neve, vapor",
+   "prompt": "(projeto Flow 15/12) ver fonte Coach_stopping_at_church_f30ab9c6.mp4",
+   "tags": [
+    "autosan",
+    "autocarro",
+    "igreja",
+    "noite",
+    "neve",
+    "natal",
+    "prl"
+   ],
+   "rostos": "nenhum"
+  },
+  {
+   "id": "am_pil01_pasterka_wnetrze",
+   "arquivo": "am_pil01_pasterka_wnetrze.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8.0,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "anos 70–80 (PRL, 1976–82)",
+   "contexto": "PL (Połaniec/Zrębin, świętokrzyskie); zbrodnia połaniecka 1976–82 — San/Autosan, Fiat 125p, przysięga, ekshumacja, ZMS Kraków, sąd PRL, Montelupich",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15",
+   "descricao": "missa do galo numa igreja neogótica de tijolo, fiéis de costas, árvore de Natal e presépio, velas (interior grande, não é a igreja real)",
+   "prompt": "(projeto Flow 15/12) ver fonte Congregation_attending_Christmas…_d3a1ea48.mp4",
+   "tags": [
+    "pasterka",
+    "missa",
+    "igreja",
+    "natal",
+    "fieis",
+    "costas",
+    "velas"
+   ],
+   "rostos": "nenhum (costas)"
   }
  ],
  "imagens": [
@@ -6332,6 +7004,363 @@
    ],
    "conta": "02mkvinisads (Nina)",
    "data": "2026-12-14"
+  },
+  {
+   "id": "am_img_pil01_san_autosan_kosciol",
+   "arquivo": "am_img_pil01_san_autosan_kosciol.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "(projeto Flow 15/12) Buses_parked_near_snowy_church_1efe9212.jpg",
+   "descricao": "San azul e Autosan creme estacionados na neve junto a igreja neogótica à noite (sem letreiros)",
+   "tags": [
+    "autocarro",
+    "san",
+    "autosan",
+    "igreja",
+    "noite",
+    "neve",
+    "natal",
+    "prl"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_krzyz_rozaniec",
+   "arquivo": "am_img_pil01_krzyz_rozaniec.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "(projeto Flow 15/12) Crucifix_and_rosary_on_bus_6f4bdf01.jpg",
+   "descricao": "crucifixo de madeira com terço sobre banco de napa do autocarro, janela embaciada",
+   "tags": [
+    "krzyz",
+    "crucifixo",
+    "rozaniec",
+    "terco",
+    "przysiega",
+    "autocarro"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_sala_sadowa_prl",
+   "arquivo": "am_img_pil01_sala_sadowa_prl.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "(projeto Flow 15/12) Empty_courtroom_in_communist_Poland_d4d0880f.jpg",
+   "descricao": "sala de audiências PRL vazia, banco dos juízes, banco dos réus; águia SEM coroa (conferido)",
+   "tags": [
+    "sad",
+    "tribunal",
+    "sala",
+    "prl",
+    "orzel_bez_korony",
+    "1979"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_wiezienie_korytarz",
+   "arquivo": "am_img_pil01_wiezienie_korytarz.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "(projeto Flow 15/12) Empty_prison_corridor_in_winter_2a63cbe2.jpg",
+   "descricao": "corredor de prisão antigo com portas de cela, abóbada, inverno",
+   "tags": [
+    "prisao",
+    "wiezienie",
+    "korytarz",
+    "montelupich",
+    "celas"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_fiat125p_noc",
+   "arquivo": "am_img_pil01_fiat125p_noc.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "(projeto Flow 15/12) Fiat_parked_on_snowy_road_196d5564.jpg",
+   "descricao": "Fiat 125p parado em estrada nevada à noite, faróis acesos, postes de madeira",
+   "tags": [
+    "fiat125p",
+    "carro",
+    "estrada",
+    "neve",
+    "noite",
+    "prl"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_ekshumacja_cmentarz",
+   "arquivo": "am_img_pil01_ekshumacja_cmentarz.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "1360x1530",
+   "formato": "retrato (díptico cortado)",
+   "prompt": "(projeto Flow 15/12) Militiamen_investigating_bus_in_…_adc2c740.jpg",
+   "descricao": "cemitério de aldeia com neve a derreter, sepultura cercada de lona, pás (metade esquerda do díptico; retrato)",
+   "tags": [
+    "cemiterio",
+    "cmentarz",
+    "ekshumacja",
+    "exumacao",
+    "primavera"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_milicja_san_rowie",
+   "arquivo": "am_img_pil01_milicja_san_rowie.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "1360x1530",
+   "formato": "retrato (díptico cortado)",
+   "prompt": "(projeto Flow 15/12) Militiamen_investigating_bus_in_…_adc2c740.jpg",
+   "descricao": "San azul na vala nevada, dois milicianos de costas com lanternas (metade direita do díptico; retrato)",
+   "tags": [
+    "milicja",
+    "milicianos",
+    "san",
+    "autocarro",
+    "vala",
+    "neve",
+    "noite",
+    "prl"
+   ],
+   "rostos": "nenhum (costas)",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_kartka_odciski",
+   "arquivo": "am_img_pil01_kartka_odciski.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "(projeto Flow 15/12) Notebook_paper_on_bus_seat_e420a697.jpg",
+   "descricao": "folha de caderno com dezenas de impressões digitais, alfinete e terço sobre banco do autocarro",
+   "tags": [
+    "kartka",
+    "papel",
+    "impressoes",
+    "odciski",
+    "agrafka",
+    "rozaniec",
+    "przysiega"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_maszyna_akta",
+   "arquivo": "am_img_pil01_maszyna_akta.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "(projeto Flow 15/12) Typewriter_on_desk_with_case_c6be243c.jpg",
+   "descricao": "máquina de escrever cinzenta com folha (texto ilegível), autos atados, carimbo, candeeiro",
+   "tags": [
+    "maquina_de_escrever",
+    "akta",
+    "autos",
+    "carimbo",
+    "prokuratura",
+    "prl"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_zrebin_dom_zima",
+   "arquivo": "am_img_pil01_zrebin_dom_zima.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "1360x1530",
+   "formato": "retrato (díptico cortado)",
+   "prompt": "(projeto Flow 15/12) Winter_farmhouse_and_forensic_wo…_22186ca1.jpg",
+   "descricao": "casa rural de tijolo com poço e cerca, neve, fumo da chaminé (metade esquerda do díptico; retrato)",
+   "tags": [
+    "casa",
+    "aldeia",
+    "zrebin",
+    "inverno",
+    "neve",
+    "poco",
+    "prl"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_zms_lab_klucz",
+   "arquivo": "am_img_pil01_zms_lab_klucz.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "1360x1530",
+   "formato": "retrato (díptico cortado)",
+   "prompt": "(projeto Flow 15/12) Winter_farmhouse_and_forensic_wo…_22186ca1.jpg",
+   "descricao": "mesa de medicina legal: microscópio, paquímetro, régua, chave de rodas em cruz ao lado de molde de gesso (metade direita do díptico; retrato)",
+   "tags": [
+    "laboratorio",
+    "medicina_legal",
+    "zms",
+    "klucz",
+    "chave_de_rodas",
+    "molde",
+    "prova"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_matka_okno",
+   "arquivo": "am_img_pil01_matka_okno.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "(projeto Flow 15/12) Woman_looking_out_window_62118788.jpg",
+   "descricao": "idosa de lenço de costas à janela da cozinha rural no inverno, ícone na parede",
+   "tags": [
+    "matka",
+    "mae",
+    "idosa",
+    "janela",
+    "inverno",
+    "cozinha",
+    "costas"
+   ],
+   "rostos": "nenhum (costas)",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil01_klucz_kol_snieg",
+   "arquivo": "am_img_pil01_klucz_kol_snieg.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "PIL01",
+   "gerador": "Google Flow · Nano Banana 3",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "prompt": "(projeto Flow 15/12) Wrench_lying_in_snow_d2a2b64e.jpg",
+   "descricao": "chave de rodas em cruz na neve à beira da estrada à noite, faróis ao longe",
+   "tags": [
+    "klucz",
+    "chave_de_rodas",
+    "arma",
+    "neve",
+    "estrada",
+    "noite"
+   ],
+   "rostos": "nenhum",
+   "rotulo_obrigatorio": "REKONSTRUKCJA (AI)",
+   "usado_em": [
+    "AM PIL01"
+   ],
+   "conta": "02mkvinisads (Nina, Pro)",
+   "data": "2026-12-15"
   }
  ]
 }
