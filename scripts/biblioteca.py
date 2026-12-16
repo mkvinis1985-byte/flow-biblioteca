@@ -73,6 +73,18 @@ def canal_cod(canal_origem):
     return str(canal_origem or "").split("(")[0].strip() or "?"
 
 
+def canal_padrao(a):
+    """Canal de quem consulta: --canal, senão variável BIBLIOTECA_CANAL (AM, FZ...)."""
+    return (getattr(a, "canal", None) or os.environ.get("BIBLIOTECA_CANAL") or "").strip().upper()
+
+
+def canal_cruzado(it, canal):
+    """Regra do dono (16/12/2026): cada canal só usa o que ele próprio gerou (canal_origem).
+    Devolve o canal de origem do item quando é de OUTRO canal; senão None."""
+    orig = canal_cod(it.get("canal_origem"))
+    return None if orig.upper() == canal.upper() else orig
+
+
 def uso_parse(texto):
     """"FZ DE05 Short S1 (abertura)" -> dict(canal, ep, num, short, sid, abertura)."""
     m = _USO.match(str(texto))
@@ -205,6 +217,11 @@ def cmd_buscar(a):
     ult = ultimos_eps(cat, a.nao_usado_desde) if a.nao_usado_desde else {}
     tags = [norm(t) for t in lista_arg(a.tags)]
     texto = norm(a.texto)
+    canal = canal_padrao(a)
+    if not canal and not a.todos_canais:
+        print("ERRO: informe --canal AM|FZ (ou BIBLIOTECA_CANAL). Regra 16/12/2026: cada canal "
+              "só usa clipes/imagens com o seu próprio canal_origem. --todos-canais = só consulta.")
+        return 2
     achados = []
     for tipo, it in itens(cat):
         if a.tipo and tipo != a.tipo[0]:
@@ -213,7 +230,7 @@ def cmd_buscar(a):
             continue
         if a.cor and cor_de(it, der) != a.cor:
             continue
-        if a.canal and canal_cod(it.get("canal_origem")).upper() != a.canal.upper():
+        if canal and not a.todos_canais and canal_cruzado(it, canal):
             continue
         if aviso(it) == "!" and not a.incluir_nao_usar:
             continue
@@ -243,6 +260,9 @@ def cmd_buscar(a):
         partes.append("usado: " + (" ".join(usos_cod(it)) or "nunca"))
         if aviso(it):
             partes.append("AVISO" if aviso(it) == "?" else "NAO_USAR")
+        if a.todos_canais:
+            orig = canal_cod(it.get("canal_origem"))
+            partes.append("canal " + orig + ("" if canal and orig.upper() == canal else " (NAO USAR: outro canal)"))
         if a.desc:
             partes.append((it.get("descricao") or "")[:70])
         print(" | ".join(partes))
@@ -295,8 +315,12 @@ def cmd_reservar(a):
     ult = ultimos_eps(cat, 3)
     # checagens antes de gravar qualquer coisa
     bloqueio = []
+    cruzado = []
     for i in ids:
         it = por_id[i]
+        orig = canal_cruzado(it, novo["canal"])
+        if orig:
+            cruzado.append("%s: é do canal %s, não do %s" % (i, orig, novo["canal"]))
         if it.get("NAO_USAR"):
             bloqueio.append("%s: NAO_USAR" % i)
         if novo["short"]:
@@ -305,6 +329,11 @@ def cmd_reservar(a):
                 bloqueio.append("%s: já usado em outro Short (%s)" % (i, " ".join(c)))
         if novo["abertura"] and any(u["abertura"] for u in usos(it)):
             bloqueio.append("%s: já foi abertura" % i)
+    if cruzado:
+        for b in cruzado:
+            print("PROIBIDO " + b)
+        print("nada gravado: regra 16/12/2026, um canal nunca usa clipe/imagem de outro (--forcar não vale aqui)")
+        return 1
     if bloqueio and not a.forcar:
         for b in bloqueio:
             print("BLOQUEADO " + b)
@@ -338,6 +367,7 @@ def cmd_checar_shorts(a):
     novo = None
     if a.uso:
         _, novo = uso_texto(a.uso if uso_parse(a.uso) and uso_parse(a.uso)["short"] else a.uso + "-short")
+    canal_chk = novo["canal"] if novo else os.environ.get("BIBLIOTECA_CANAL", "").strip().upper()
     ruins = 0
     ids = lista_arg(a.ids)
     for i in ids:
@@ -345,6 +375,10 @@ def cmd_checar_shorts(a):
             print("ERRO %s: id não existe" % i)
             ruins += 1
             continue
+        orig = canal_cruzado(por_id[i], canal_chk) if canal_chk else None
+        if orig:
+            print("PROIBIDO %s: é do canal %s, não do %s" % (i, orig, canal_chk))
+            ruins += 1
         c = conflitos_short(por_id[i], novo)
         if c:
             print("REPETIDO %s: já em %s" % (i, " ".join(c)))
@@ -419,7 +453,10 @@ def main(argv=None):
     b.add_argument("--tipo", choices=["clipe", "imagem"])
     b.add_argument("--formato", choices=["16:9", "9:16"])
     b.add_argument("--cor", choices=["cor", "pb"])
-    b.add_argument("--canal", help="canal de origem (FZ, AM, ...)")
+    b.add_argument("--canal", help="seu canal (AM, FZ): só mostra itens com esse canal_origem; "
+                   "padrão: variável BIBLIOTECA_CANAL; obrigatório")
+    b.add_argument("--todos-canais", action="store_true",
+                   help="só consulta: lista todos os canais e marca os de outro canal como NAO USAR")
     b.add_argument("--nao-usado-desde", type=int, metavar="N",
                    help="fora dos últimos N episódios de qualquer canal")
     b.add_argument("--nunca-usado", action="store_true")
