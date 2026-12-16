@@ -5937,6 +5937,37 @@
    ],
    "conta": "02mkvinisads",
    "data": "2026-12-15"
+  },
+  {
+   "id": "am_r1217_zuk_abertura",
+   "arquivo": "am_r1217_zuk_abertura.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "R1217",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "720x1280",
+   "formato": "9:16",
+   "pais": "EG",
+   "epoca": "anos 2010",
+   "contexto": "Magdalena Żuk (Egito 2017); Short de retorno r1217",
+   "descricao": "Corredor de hotel vazio ao entardecer, cortina ao vento, piscina ao fundo | sem pessoas",
+   "prompt": "Cinematic vertical shot, Egyptian Red Sea resort town at dusk, empty hotel corridor with a half-open balcony door and sheer curtain moving in the warm night wind, distant palm trees and turquoise light, slow dolly forward, tense true-crime atmosphere, muted colors, no people, no text, no logos, no license plates",
+   "tags": [
+    "hotel",
+    "korytarz",
+    "zmierzch",
+    "egipt",
+    "zaslona",
+    "basen"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM R1217 Short S1 abertura"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-16"
   }
  ],
  "imagens": [
