@@ -5,10 +5,15 @@ Use o script ou, se precisar ler algo, só o `catalogo_resumo.json` (cerca de 8 
 
 Painel para ver tudo: https://mkvinis1985-byte.github.io/flow-biblioteca/
 
+> **REGRA DO DONO (16/12/2026): sem troca entre canais.** O AM só usa clipes/imagens com
+> `canal_origem` "AM"; o FZ só usa os com "FZ". Nada de itens de outro canal (nem genéricos de
+> outros canais, como BP/SCS). O `buscar` exige `--canal` (ou `BIBLIOTECA_CANAL`), o `reservar`
+> recusa item de outro canal (o `--forcar` não vale para isso) e o `checar-shorts` marca `PROIBIDO`.
+
 ## 1. Antes de gerar clipe novo no Flow, procure o que já existe
 
 ```
-python3 scripts/biblioteca.py buscar --tags "floresta,noite" --formato 16:9 --nao-usado-desde 3
+python3 scripts/biblioteca.py buscar --canal AM --tags "floresta,noite" --formato 16:9 --nao-usado-desde 5
 ```
 
 Resposta, uma linha por item: `id | tipo formato cor duração | usado: ...`
@@ -16,7 +21,8 @@ Resposta, uma linha por item: `id | tipo formato cor duração | usado: ...`
 Opções úteis:
 - `--tags a,b` todas as tags têm de bater (sem acento nem maiúscula); `--qualquer` = basta uma
 - `--texto "palavra"` procura na descrição, prompt e contexto
-- `--tipo clipe|imagem`, `--formato 16:9|9:16`, `--cor cor|pb`, `--canal FZ|AM`
+- `--tipo clipe|imagem`, `--formato 16:9|9:16`, `--cor cor|pb`
+- `--canal AM|FZ` obrigatório (ou `export BIBLIOTECA_CANAL=AM`): só itens do seu canal; `--todos-canais` = só consulta, marca os de outro canal como NAO USAR
 - `--nao-usado-desde 3` fora dos últimos 3 episódios de qualquer canal
 - `--nunca-usado`, `--livre-para-short`
 - `--so-ids` só os ids; `--desc` mostra o início da descrição; `--limite 20`
