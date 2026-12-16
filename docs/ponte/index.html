@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Ponte TikTok</title>
+<style>body{font:16px system-ui;margin:2em;background:#111;color:#eee}</style></head>
+<body><h3>Ponte de envio (AM → TikTok)</h3><p id="s">A carregar…</p>
+<script>
+// Busca o vídeo público (URL no hash: #u=<url>&n=<nome>) e entrega-o à janela do TikTok que abriu esta página.
+const p=new URLSearchParams(location.hash.slice(1));
+const s=document.getElementById('s');
+const alvo='https://www.tiktok.com';
+(async()=>{
+  try{
+    if(!window.opener) throw new Error('sem janela de origem');
+    const r=await fetch(p.get('u'));
+    if(!r.ok) throw new Error('HTTP '+r.status);
+    const b=await r.blob();
+    const f=new File([b],p.get('n')||'video.mp4',{type:'video/mp4'});
+    s.textContent='Enviando '+f.name+' ('+Math.round(f.size/1e6)+' MB)…';
+    window.addEventListener('message',e=>{if(e.origin===alvo&&e.data==='ok'){s.textContent='Entregue.';setTimeout(()=>window.close(),500);}});
+    window.opener.postMessage({ponte:true,file:f},alvo);
+  }catch(e){s.textContent='Erro: '+e.message;}
+})();
+</script></body></html>
