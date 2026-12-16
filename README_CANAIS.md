@@ -72,6 +72,6 @@ Uma linha por item: `[id, tipo, formato, cor, dur, tags, usado, aviso]`
 
 ## O que não muda
 
-- Subir clipes e imagens: igual (ramo `entrada-AAAAMMDD<canal><letra>`, pasta `entrada/`).
+- Subir clipes e imagens: `python3 scripts/importar.py importar <CANAL> <pasta> --mapa mapa.json` (primeiro com `--simular`). Faz o ramo `entrada-AAAAMMDD<canal><letra>`, a cópia na pasta partilhada e as entradas do catálogo (com `conta` e `sha256`). À mão só se o programa falhar.
 - Entradas novas no `catalogo.json`: mesmo formato. Campos opcionais novos, se quiser gravar: `conta` (conta do Flow), `cor` (`cor` ou `pb`), `data` (`AAAA-MM-DD`). Sem eles, cor e data são calculadas sozinhas.
 - Miniaturas, `docs/derivados.json` e `catalogo_resumo.json` são do workflow. Não mexer.

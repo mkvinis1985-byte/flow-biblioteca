@@ -15,7 +15,16 @@ Clipes de reconstrução gerados por IA (Google Flow / Veo), partilhados pelos c
 - Fora da abertura: reusar o que tiver ligação com o episódio, quantos clipes ele pedir. Clímax e cena da capa de preferência novos; ao reusar, variar trecho/enquadramento/velocidade; clipe que foi destaque não volta como destaque; evitar muitos clipes de um episódio no seguinte e o mesmo clipe 2x no mesmo vídeo. O canal não pode parecer feito em massa.
 - Ao usar: acrescentar "<CANAL> EPxx" em `usado_em`.
 
-## Subir clipes novos
+## Subir clipes novos — um comando (`scripts/importar.py`)
+Depois de baixar do Flow (720p) e copiar os ficheiros da pasta Downloads para a máquina de trabalho:
+```
+python3 scripts/importar.py listar <pasta_com_os_downloads>                 # o que há (duração, resolução, hora)
+python3 scripts/importar.py importar <CANAL> <pasta> --mapa mapa.json --simular   # confere tudo, não altera nada
+python3 scripts/importar.py importar <CANAL> <pasta> --mapa mapa.json             # faz a entrada inteira
+```
+`mapa.json` diz qual ficheiro vira qual id e a descrição (formato no cabeçalho do script). O programa confere cada ficheiro (abre, duração, resolução, nome, repetido por sha256), guarda cópia conferida em `/mnt/project-files/<canal>_<ep>_flow/` (.gz + LEIA.txt), cria o ramo `entrada-*` só com os ficheiros novos e acrescenta as entradas no `catalogo.json` (canal_origem, conta, ep_origem, dur, res, formato, data, sha256) com PR e merge. Saída 2 = repetir o mesmo comando daqui a uns minutos (anexo ainda a chegar ao Release). Teste: `python3 scripts/teste_importar.py` (biblioteca de mentira, nada toca na verdadeira).
+
+### À mão (reserva)
 1. No Flow: baixar em 720p (Tamanho original) → vai para a pasta Downloads do PC.
 2. Copiar o ficheiro para o ambiente de trabalho e renomear `<canal>_<nome>.mp4` (ex.: `am_fuga_bloki.mp4`, `fz_tatort_nacht.mp4`; vertical: sufixo `_v`).
 3. Criar ramo `entrada-AAAAMMDD<canal><letra>` com os vídeos na pasta `entrada/`, push.
