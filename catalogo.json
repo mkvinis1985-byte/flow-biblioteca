@@ -5972,6 +5972,406 @@
    ],
    "conta": "02mkvinisads",
    "data": "2026-12-16"
+  },
+  {
+   "id": "am_pil02_klatka_dym",
+   "arquivo": "am_pil02_klatka_dym.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "escada de prédio antigo, fumo sob a porta (abertura) | QC: sem rosto, bombeiro de capacete sem rosto",
+   "prompt": "",
+   "tags": [
+    "klatka",
+    "dym",
+    "warszawa"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02 abertura"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-16",
+   "sha256": "b289d5680cd9d4d38df96b24ba7f7f5e887e16a3d8f4f2b79aa250e70896fe0f"
+  },
+  {
+   "id": "am_pil02_zeszyt_wloski",
+   "arquivo": "am_pil02_zeszyt_wloski.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "caderno de italiano numa mesa | QC: sem rosto/texto legível",
+   "prompt": "",
+   "tags": [
+    "zeszyt",
+    "lekcje"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-16",
+   "sha256": "30088ce50de2d9859da6a132ee96c6d8d2813942f2da2212b9300f0bd530d911"
+  },
+  {
+   "id": "am_pil02_zeszyt_wloski_b",
+   "arquivo": "am_pil02_zeszyt_wloski_b.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "caderno de italiano, variante | QC: sem rosto",
+   "prompt": "",
+   "tags": [
+    "zeszyt",
+    "lekcje"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-16",
+   "sha256": "039bc8b6d0d6774cf81feee699927c1f843a1699495a5119db29d18f1413896e"
+  },
+  {
+   "id": "am_pil02_taxi_noc",
+   "arquivo": "am_pil02_taxi_noc.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "táxi ao longe numa rua de Varsóvia à noite | QC: sem matrícula",
+   "prompt": "",
+   "tags": [
+    "taxi",
+    "noc",
+    "warszawa"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "02mkvinisads",
+   "data": "2026-12-16",
+   "sha256": "308193795fff525b647cd9d7805f143bc02eae84c8141700ef05a669fd1114b0"
+  },
+  {
+   "id": "am_pil02_monitoring",
+   "arquivo": "am_pil02_monitoring.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "imagem de câmara de vigilância, silhueta de costas | QC: só REKONSTRUKCJA, curto",
+   "prompt": "",
+   "tags": [
+    "monitoring",
+    "cctv"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "marcos.baldasserini",
+   "data": "2026-12-16",
+   "sha256": "758f5986ebf70168bafcbafa0f4c339515ade94a648133fa2fab502ee2913bc2"
+  },
+  {
+   "id": "am_pil02_tablet_pensjonat",
+   "arquivo": "am_pil02_tablet_pensjonat.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "tablet sobre cama de pensão | QC: sem rosto/texto",
+   "prompt": "",
+   "tags": [
+    "tablet",
+    "pensjonat",
+    "malta"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "marcos.baldasserini",
+   "data": "2026-12-16",
+   "sha256": "72e3802b8898012e4de32c006f632b8afe94220a77f301dac60055cf04f4f96b"
+  },
+  {
+   "id": "am_pil02_prom_noc",
+   "arquivo": "am_pil02_prom_noc.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "ferry à noite no mar | QC: sem nome de navio",
+   "prompt": "",
+   "tags": [
+    "prom",
+    "noc",
+    "morze"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "marcos.baldasserini",
+   "data": "2026-12-16",
+   "sha256": "7bda3125f93c216125887ff071a5b80b3b7fe811b06cbb2feecc41052d20756e"
+  },
+  {
+   "id": "am_pil02_valletta_zmierzch",
+   "arquivo": "am_pil02_valletta_zmierzch.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "muralhas de Valletta ao entardecer | QC: contexto 3–4 s",
+   "prompt": "",
+   "tags": [
+    "valletta",
+    "malta",
+    "zmierzch"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "marcos.baldasserini",
+   "data": "2026-12-16",
+   "sha256": "1d1fcf06e969e482c8e5d5d5d4f208cb22ffeddc7cb0e9364eb43fe99558a534"
+  },
+  {
+   "id": "am_pil02_gabinet_akta",
+   "arquivo": "am_pil02_gabinet_akta.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "gabinete com pastas de processo | QC: sem texto legível",
+   "prompt": "",
+   "tags": [
+    "akta",
+    "gabinet"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "marcos.baldasserini",
+   "data": "2026-12-16",
+   "sha256": "5f27f389b6dad9f044a3ba42f0b065a5af5e2bc454d177b85d03aa8259b834c1"
+  },
+  {
+   "id": "am_pil02_cela_drzwi",
+   "arquivo": "am_pil02_cela_drzwi.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "porta de aço de cela com postigo, paredes verdes | QC: sem pessoas",
+   "prompt": "",
+   "tags": [
+    "cela",
+    "wiezienie",
+    "areszt"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "mkvinis1985",
+   "data": "2026-12-16",
+   "sha256": "bd5a918be9032071708d47ddea1504326bbeada6d01752beddb1374b40780418"
+  },
+  {
+   "id": "am_pil02_pensjonat_pokoj",
+   "arquivo": "am_pil02_pensjonat_pokoj.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "quarto de pensão em pedra calcária, Valletta | QC: sem pessoas",
+   "prompt": "",
+   "tags": [
+    "pensjonat",
+    "malta",
+    "pokoj"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "mkvinis1985",
+   "data": "2026-12-16",
+   "sha256": "6f442b469539aa2b108a831773d28adb825619bd971cbbe33306816d7c9535ec"
+  },
+  {
+   "id": "am_pil02_prom_poklad",
+   "arquivo": "am_pil02_prom_poklad.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "convés de ferry à noite, luzes de porto | QC: sem nome de navio",
+   "prompt": "",
+   "tags": [
+    "prom",
+    "noc",
+    "morze"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "mkvinis1985",
+   "data": "2026-12-16",
+   "sha256": "2501194bc7801c43a7f1aa0729cffa93da4f5c181779737418cdc2cf92e0e8a1"
+  },
+  {
+   "id": "am_pil02_samolot_wnetrze",
+   "arquivo": "am_pil02_samolot_wnetrze.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "interior vazio de avião militar de transporte | QC: sem pessoas",
+   "prompt": "",
+   "tags": [
+    "samolot",
+    "wojsko"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "mkvinis1985",
+   "data": "2026-12-16",
+   "sha256": "fe91c1cff70b0d61a97336c1fcfa8ec4af8420841906988d7ce6fc7a83757ada"
+  },
+  {
+   "id": "am_pil02_sala_sadowa",
+   "arquivo": "am_pil02_sala_sadowa.mp4",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Veo 3.1 Lite",
+   "dur": 8,
+   "res": "1280x720",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "sala de audiência polaca vazia com águia branca | QC: sem martelo, sem pessoas",
+   "prompt": "",
+   "tags": [
+    "sad",
+    "sala"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "mkvinis1985",
+   "data": "2026-12-16",
+   "sha256": "2f76105f826f8935687dd4cadf21baafde1e8bb4c525dc763ae6389b6a25a452"
   }
  ],
  "imagens": [
@@ -9860,6 +10260,60 @@
    "usado_em": [],
    "conta": "Nina (Flow)",
    "data": "2026-12-15"
+  },
+  {
+   "id": "am_img_pil02_mapa_zanik",
+   "arquivo": "am_img_pil02_mapa_zanik.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "mapa com rota que desaparece (Nano Banana) | QC: sem texto legível",
+   "prompt": "",
+   "tags": [
+    "mapa"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "marcos.baldasserini",
+   "data": "2026-12-16",
+   "sha256": "a10c2dc9dedb2cfdd1f54939efe0394d23b3cad68be5d9982b73884ef381d5fe"
+  },
+  {
+   "id": "am_img_pil02_zeszyt_wloski",
+   "arquivo": "am_img_pil02_zeszyt_wloski.jpg",
+   "release": "clipes-2026-12",
+   "canal_origem": "AM",
+   "ep_origem": "AM-PIL02",
+   "gerador": "Google Flow · Nano Banana 3 (imagem)",
+   "tipo": "imagem",
+   "res": "2720x1530",
+   "formato": "16:9",
+   "pais": "PL",
+   "epoca": "2016",
+   "contexto": "Kajetan P., Warszawa/Malta 2016",
+   "descricao": "caderno de italiano (Nano Banana) | QC: sem texto legível",
+   "prompt": "",
+   "tags": [
+    "zeszyt"
+   ],
+   "rostos": "sem rosto",
+   "rotulo_obrigatorio": "REKONSTRUKCJA / ilustracja AI",
+   "usado_em": [
+    "AM-PIL02"
+   ],
+   "conta": "marcos.baldasserini",
+   "data": "2026-12-16",
+   "sha256": "e8d7983be15094a389cd51649185cc38db844eeff0015674a56460bef03dfe6b"
   }
  ]
 }
