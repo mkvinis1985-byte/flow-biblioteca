@@ -1,4 +1,4 @@
-{"v":1,"nota":"Gerado por scripts/biblioteca.py resumo. Nao editar a mao.","campos":["id","tipo","formato","cor","dur","tags","usado","aviso"],"legenda":{"tipo":"c=clipe i=imagem","cor":"cor | pb | ?","dur":"segundos (0 em imagem)","usado":"CANAL-EP; :S ou :S1 = Short; :ab = abertura","aviso":"! = NAO_USAR, ? = tem obs no catalogo"},"ultimos3":{"AM":["R20261216","EP42","EP40"],"FZ":["DE07","DE06","DE05"]},"itens":[
+{"v":1,"nota":"Gerado por scripts/biblioteca.py resumo. Nao editar a mao.","campos":["id","tipo","formato","cor","dur","tags","usado","aviso"],"legenda":{"tipo":"c=clipe i=imagem","cor":"cor | pb | ?","dur":"segundos (0 em imagem)","usado":"CANAL-EP; :S ou :S1 = Short; :ab = abertura","aviso":"! = NAO_USAR, ? = tem obs no catalogo"},"ultimos3":{"AM":["R20261216","R1217","EP42"],"FZ":["DE07","DE06","DE05"]},"itens":[
 ["am_przysiega","c","16:9","cor",10,"interior,noite,religião,juramento,sangue,vela","AM-EP33 AM-PIL01",""],
 ["am_droga","c","16:9","cor",10,"ônibus,noite,inverno,religião","AM-EP33 AM-PIL01",""],
 ["am_autobus","c","16:9","cor",10,"estrada,neve,noite,caminhada,inverno","AM-EP33 AM-PIL01",""],
@@ -204,6 +204,7 @@
 ["am_ep42_zestaw_dowody","c","16:9","cor",8,"dowody,kominiarka,sekator,opaski,tasma","AM-EP42 AM-EP42:S3",""],
 ["am_ep42_sala_rozpraw_pl","c","16:9","cor",8,"sad,sala rozpraw,orzel,tribunal","AM-EP42 AM-EP42:S3",""],
 ["am_ep42_znicz_przejazd_swit","c","16:9","cor",8,"znicz,przejazd,swit,zima,pamiec","AM-EP42",""],
+["am_r1217_zuk_abertura","c","9:16","cor",8,"hotel,korytarz,zmierzch,egipt,zaslona,basen","AM-R1217:S1:ab",""],
 ["fz_nb_gastro_tisch","i","16:9","cor",0,"gastro,tisch","FZ-DE06",""],
 ["fz_nb_dunkel_wartet","i","16:9","cor",0,"dunkel,wartet","",""],
 ["fz_nb_taeter_gehen","i","16:9","cor",0,"taeter,gehen","FZ-DE06",""],
