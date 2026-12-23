@@ -164,7 +164,7 @@
 ["am_pil01_czarna_swit","c","16:9","cor",8,"rio,czarna,amanhecer,gelo,nevoa,inverno,salgueiro","AM-PIL01","?"],
 ["am_pil01_trzy_sylwetki_plecy","c","16:9","cor",8,"tres,silhuetas,costas,familia,estrada,neve,noite,kapliczka","AM-PIL01",""],
 ["am_pil01_korytarz_prokuratury","c","16:9","cor",8,"prokuratura,corredor,maquina-escrever,reparticao,vazio,prl","AM-PIL01",""],
-["am_pil01_autobus_drzwi","c","16:9","cor",8,"autocarro,autosan,interior,porta,neve,noite,prl","AM-PIL01","?"],
+["am_pil01_autobus_drzwi","c","16:9","cor",8,"autocarro,autosan,interior,porta,neve,noite,prl","AM-PIL01","!"],
 ["am_pil01_swieca_parapet","c","16:9","cor",8,"vela,parapeito,neve,janela,luto,noite,inverno","AM-PIL01",""],
 ["am_pil01_droga_swit","c","16:9","cor",8,"estrada,neve,amanhecer,campos,krzyz,aldeia,inverno","AM-PIL01","?"],
 ["am_pil01_wodka_san","c","16:9","cor",6.0,"autocarro,san,vodka,interior,noite,passageiros,costas,prl","AM-PIL01",""],
