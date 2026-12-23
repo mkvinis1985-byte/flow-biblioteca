@@ -4722,7 +4722,8 @@
     "prl"
    ],
    "rostos": "nenhum (de costas)",
-   "obs": "Clipe inteiro útil COM crop 1209x680+35+40 (tira a placa „AUTOSAN H9” legível no topo). Motorista de costas."
+   "obs": "Clipe inteiro útil COM crop 1209x680+35+40 (tira a placa „AUTOSAN H9” legível no topo). Motorista de costas.",
+   "NAO_USAR": "Erro visível: a porta do autocarro abre onde devia estar o para-brisas; placa „AUTOSAN H9” gerada pela IA. Criticado por 3 espectadores no Połaniec (mPjn4nP4P5I, 8:56) em 23/12/2026. Não reutilizar."
   },
   {
    "id": "am_pil01_swieca_parapet",
